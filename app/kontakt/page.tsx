@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Kontakt – Waschtls Schmankerl',
+  title: 'Kontakt',
   description: 'Fragen, Feedback oder eine Empfehlung für unsere Unterwegs-Liste? Schreib uns einfach.',
 };
 

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import ProdukteClient from './ProdukteClient';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Produktempfehlungen – Waschtls Schmankerl',
+  title: 'Glutenfreie Produktempfehlungen',
   description:
     'Unsere ehrlichen Empfehlungen: Mehle, Nudeln, Snacks, Backzutaten und Küchenzubehör – was wir zuhause wirklich verwenden.',
 };

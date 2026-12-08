@@ -1,7 +1,7 @@
 import RecipeLayout from '@/app/components/RecipeLayout';
 
 export const metadata = {
-  title: 'Glutenfreies Schnitzel mit Kartoffelbrei | Waschtls Schmankerl',
+  title: 'Glutenfreies Schnitzel mit Kartoffelbrei',
   description: 'Knuspriges Schnitzel mit glutenfreiem Paniermehl und cremigem Kartoffelbrei – bei uns der absolute Lieblingsfreitag.',
 };
 

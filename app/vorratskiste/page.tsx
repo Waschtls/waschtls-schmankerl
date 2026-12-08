@@ -230,7 +230,7 @@ const SEKTIONEN: Sektion[] = [
         emoji: '🍫', name: 'Zartbitterschokolade (mind. 70%)', marke: 'Lindt, Ritter Sport Zartbitter, dm Bio',
         status: 'check', statusText: 'Reine Zartbitterschokolade ist meist GF – Milchschokolade und Pralinen immer prüfen.',
         sterne: 5,
-        desc: 'Zartbitterschokolade ab 70% ist fast immer glutenfrei und ein zuverlässiger Notfall-Snack. Lindt Excellence ist bei uns dauerhaft zu Hause.',
+        desc: 'Zartbitterschokolade ab 70 % ist häufig glutenfrei und ein guter Notfall-Snack – trotzdem jede Sorte auf Zutaten und Spurenhinweis prüfen. Lindt Excellence ist bei uns dauerhaft zu Hause.',
         tipp: 'Für Kinder: Zartbitter-Stücke in selbst gemachte Kekse einbacken – kein Unterschied zu normaler Schokolade.',
         kaufen: 'Überall',
         naehrwerte: 'Pro 25 g ca. 135 kcal · 2 g Eiweiß · 12 g KH · enthält Milchspuren möglich',

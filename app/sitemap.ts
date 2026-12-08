@@ -46,6 +46,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'avocado-schoko-creme',
     'apfelspalten',
     'apfelringe',
+    'apfelringe-frischkaese',
+    'apfelspalten-himbeer-dip',
+    'apfelkuechle',
+    'bananenwaffeln-datteln',
+    'blechpizza-glutenfrei',
+    'kokos-schoko-mousse',
+    'lachskuechler',
+    'kleinkind',
   ];
 
   const wissen = [
@@ -67,6 +75,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'produkte-einkauf',
     'zaehne-zoeliakiie',
     'ncgs-glutenunvertraeglichkeit',
+    'zoeliakie-genetik',
+    'grad-der-behinderung-zoeliakiie',
+    'neue-therapien-2026',
+    'vorlagen',
+    'schule-kita/pausenbrot-snacks',
+    'schule-kita/vorlagen',
+    'schule-kita/klassenfahrt',
   ];
 
   return [

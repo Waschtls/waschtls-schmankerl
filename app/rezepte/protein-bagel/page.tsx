@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Protein-Bagel – Waschtls Schmankerl',
+  title: 'Glutenfreie Protein-Bagel',
   description: 'Glutenfreie Quark-Bagel mit 22g Eiweiß pro Stück – ohne Hefe, in 30 Minuten fertig. Ideal für die Brotdose.',
 };
 

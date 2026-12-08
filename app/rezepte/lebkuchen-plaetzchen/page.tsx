@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Lebkuchen-Plätzchen – Waschtls Schmankerl',
+  title: 'Glutenfreie Lebkuchen-Plätzchen',
   description: 'Weiche, würzige Lebkuchen-Plätzchen zum Ausstechen – glutenfrei mit Schär Mix It!. Perfekt für die Weihnachtsbäckerei mit Kindern.',
 };
 

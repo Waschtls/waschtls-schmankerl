@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Italienische Focaccia – Waschtls Schmankerl',
+  title: 'Glutenfreie Italienische Focaccia',
   description: 'Luftige glutenfreie Focaccia mit Knoblauchbutter und Parmesan – mit Caputo Fioreglut. Knusprige Kruste, weiches Inneres, kein Kneten nötig.',
 };
 

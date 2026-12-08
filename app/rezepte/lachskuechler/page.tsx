@@ -1,7 +1,7 @@
 import RecipeLayout from '@/app/components/RecipeLayout';
 
 export const metadata = {
-  title: 'Lachsküchler glutenfrei | Waschtls Schmankerl',
+  title: 'Lachsküchler glutenfrei',
   description: 'Saftige Lachsküchler aus frischem Lachs, glutenfreiem Toast und Ei – schnell in der Pfanne gebraten, perfekt für die ganze Familie.',
 };
 

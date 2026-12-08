@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Neue Hoffnung bei Zöliakie: Therapien & Forschung 2026 | Waschtls Schmankerl',
+  title: 'Neue Hoffnung bei Zöliakie: Therapien & Forschung 2026',
   description:
     'Was sich gerade in der Zöliakie-Forschung tut: neue Medikamente, klinische Studien und eine wichtige Petition — einfach erklärt für betroffene Familien.',
 };

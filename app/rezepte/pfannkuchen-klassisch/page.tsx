@@ -1,7 +1,7 @@
 import RecipeLayout from '@/app/components/RecipeLayout';
 
 export const metadata = {
-  title: 'Glutenfreie Pfannkuchen (klassisch) | Waschtls Schmankerl',
+  title: 'Glutenfreie Pfannkuchen (klassisch)',
   description: 'Klassische glutenfreie Pfannkuchen mit Schär Mix It – hauchdünn, goldbraun, mit allem was drauf gehört.',
 };
 

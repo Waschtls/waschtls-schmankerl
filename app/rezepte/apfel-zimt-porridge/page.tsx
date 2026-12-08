@@ -27,7 +27,7 @@ export default function ApfelZimtPorridgePage() {
         '300 ml Milch (oder Hafer-/Mandelmilch)',
         '1 Apfel, geschält und gerieben',
         '1 TL Zimt',
-        '1 TL Honig oder Ahornsirup (optional)',
+        '1 TL Honig oder Ahornsirup (optional; Honig erst ab 1 Jahr)',
         '1 Prise Salz',
       ]}
       naehrwerte={{
@@ -41,7 +41,7 @@ export default function ApfelZimtPorridgePage() {
         'Haferflocken, Milch und Salz in einem Topf bei mittlerer Hitze aufkochen.',
         'Hitze reduzieren und unter Rühren 3–4 Minuten köcheln lassen, bis die Masse cremig wird.',
         'Geriebenen Apfel und Zimt einrühren, nochmals 1 Minute erwärmen.',
-        'Mit Honig süßen nach Geschmack und servieren.',
+        'Nach Geschmack süßen und servieren – für Babys unter 1 Jahr ohne Honig.',
         'Optional: mit Apfelscheiben, Zimt-Zucker oder Nüssen toppen.',
       ]}
       tipps={[

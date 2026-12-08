@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Bananenmuffins ohne Mehl – Waschtls Schmankerl',
+  title: 'Glutenfreie Bananenmuffins ohne Mehl',
   description: 'Bananenmuffins ohne Mehl und ohne Zucker – nur 4 Zutaten, glutenfrei und bei Kindern ein Hit.',
 };
 

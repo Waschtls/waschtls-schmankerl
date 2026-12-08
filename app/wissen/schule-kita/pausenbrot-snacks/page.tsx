@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreies Pausenbrot & Snacks für Schule und Kita | Waschtls Schmankerl',
+  title: 'Glutenfreies Pausenbrot & Snacks für Schule und Kita',
   description:
     'Was kommt ins glutenfreie Pausenbrot? Konkrete Ideen für Schule und Kita – was hält, was schmeckt, was das Kind auch wirklich isst. Aus dem Alltag einer Zöliakie-Familie.',
 };

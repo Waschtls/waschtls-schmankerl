@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Rezepte für Kleinkinder ab 1 Jahr | Waschtls Schmankerl',
+  title: 'Glutenfreie Rezepte für Kleinkinder ab 1 Jahr',
   description:
     'Glutenfreie Rezepte für Kleinkinder – ohne Zucker, schnell und alltagstauglich. Snacks, Frühstück und Hauptgerichte für Kinder ab 1 Jahr.',
 };

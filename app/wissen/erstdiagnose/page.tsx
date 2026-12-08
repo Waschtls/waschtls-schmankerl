@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Zöliakie Erstdiagnose – Was jetzt? | Waschtls Schmankerl',
+  title: 'Zöliakie Erstdiagnose – Was jetzt?',
   description:
     'Dein Kind hat gerade die Diagnose Zöliakie bekommen – und du weißt nicht wo anfangen? Hier bekommst du ehrliche, praktische Antworten von einer Familie die genau da war.',
 };

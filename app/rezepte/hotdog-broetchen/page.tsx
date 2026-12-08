@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Hot Dog Brötchen – Waschtls Schmankerl',
+  title: 'Glutenfreie Hot Dog Brötchen',
   description: 'Weiche, luftige Hot Dog Brötchen ohne Gluten – mit Flohsamenschalen und Vollkornreismehl. Perfekt für den Grill, einfrierbar.',
 };
 

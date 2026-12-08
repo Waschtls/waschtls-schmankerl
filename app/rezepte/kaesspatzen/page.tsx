@@ -1,7 +1,7 @@
 import RecipeLayout from '@/app/components/RecipeLayout';
 
 export const metadata = {
-  title: 'Glutenfreie Kässpatzen | Waschtls Schmankerl',
+  title: 'Glutenfreie Kässpatzen',
   description: 'Echte bayerische Kässpatzen – mit Schär Mix It Mehl und Bergkäse. Genau so wie früher, nur glutenfrei.',
 };
 

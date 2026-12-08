@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Blechpizza – 4 Bleche | Waschtls Schmankerl',
+  title: 'Glutenfreie Blechpizza – 4 Bleche',
   description: 'Glutenfreie Blechpizza – Teig gemeinsam gehen lassen, dann teilen und mit dem Edelstahlroller ausrollen. 210 °C, 15–20 Minuten. Einfacher als die runde Variante.',
 };
 

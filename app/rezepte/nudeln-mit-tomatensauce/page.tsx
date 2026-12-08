@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Nudeln mit Tomatensauce – Waschtls Schmankerl',
+  title: 'Glutenfreie Nudeln mit Tomatensauce',
   description: 'Der glutenfreie Alltagsklassiker: Reisnudeln mit selbstgemachter Tomatensauce – schnell, lecker, kinderfreundlich.',
 };
 

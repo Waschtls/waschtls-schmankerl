@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Zöliakie und Genetik: Müssen meine anderen Kinder getestet werden? | Waschtls Schmankerl',
+  title: 'Zöliakie und Genetik: Müssen meine anderen Kinder getestet werden?',
   description:
     'Was Gene mit Zöliakie zu tun haben, welches Risiko Geschwister haben und wann ein Gentest sinnvoll ist – einfach erklärt für betroffene Familien.',
 };

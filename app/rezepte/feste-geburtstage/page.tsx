@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Glutenfrei feiern – Kindergeburtstag & Feste | Waschtls Schmankerl',
+  title: 'Glutenfrei feiern – Kindergeburtstag & Feste',
   description:
     'Alles für einen glutenfreien Kindergeburtstag: Rezepte, Tipps für die Party-Planung und wie wir das bei unserem Sohn gemacht haben.',
 };

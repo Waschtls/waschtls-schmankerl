@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreies Bananenbrot mit Nutella-Füllung – Waschtls Schmankerl',
+  title: 'Glutenfreies Bananenbrot mit Nutella-Füllung',
   description: 'Saftiges glutenfreies Bananenbrot mit Nutella-Kern und Schokodrops – 10 Stück, perfekt für die Brotdose.',
 };
 

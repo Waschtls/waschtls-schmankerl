@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Pfannkuchen aus Reismehl – Waschtls Schmankerl',
+  title: 'Glutenfreie Pfannkuchen aus Reismehl',
   description: 'Fluffige Pfannkuchen aus Reismehl – glutenfrei, schnell gemacht und bei Kindern genauso beliebt wie das Original.',
 };
 
