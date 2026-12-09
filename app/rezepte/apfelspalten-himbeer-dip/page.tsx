@@ -39,7 +39,7 @@ export default function ApfelspaltenHimbeerDipPage() {
       zubereitung={[
         'Himbeeren (tiefgekühlt kurz auftauen lassen oder frisch verwenden) in ein Schälchen geben.',
         'Mit einer Gabel zerdrücken bis ein Püree entsteht – für eine glattere Konsistenz kurz mit dem Stabmixer pürieren.',
-        'Optional einen Spritzer Zitronensaft unterrühren – macht den Dip etwas spritziger.',
+        'Optional einen Spritzer Zitronensaft unterrühren – macht den Dip etwas spritziger. Ab 1 Jahr nach Wunsch mit etwas Honig süßen.',
         'Äpfel waschen, entkernen und in pommes-große Spalten schneiden.',
         'Apfelspalten mit dem Himbeer-Dip servieren – Kinder tunken sie gern selbst.',
       ]}

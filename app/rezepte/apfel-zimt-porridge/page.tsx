@@ -41,7 +41,7 @@ export default function ApfelZimtPorridgePage() {
         'Haferflocken, Milch und Salz in einem Topf bei mittlerer Hitze aufkochen.',
         'Hitze reduzieren und unter Rühren 3–4 Minuten köcheln lassen, bis die Masse cremig wird.',
         'Geriebenen Apfel und Zimt einrühren, nochmals 1 Minute erwärmen.',
-        'Nach Geschmack süßen und servieren – für Babys unter 1 Jahr ohne Honig.',
+        'Nach Geschmack mit Honig oder Ahornsirup süßen und servieren – für Babys unter 1 Jahr ohne Honig.',
         'Optional: mit Apfelscheiben, Zimt-Zucker oder Nüssen toppen.',
       ]}
       tipps={[
