@@ -45,6 +45,7 @@ export default function PfannkuchenKlassischPage() {
         'Eine Kelle Teig in die Pfanne gießen und sofort durch Schwenken gleichmäßig verteilen. Der Teig soll dünn sein.',
         'Ca. 2 Minuten backen bis die Oberfläche matt ist und die Ränder sich leicht lösen. Wenden und weitere 1 Minute backen.',
         'Fertige Pfannkuchen auf einem Teller stapeln und mit einem sauberen Küchentuch abdecken – bleiben so warm und weich.',
+        'Mit Apfelmus, Marmelade oder Nutella bestreichen, nach Wunsch mit frischen Beeren oder Bananenscheiben belegen und mit Puderzucker oder Ahornsirup servieren.',
       ]}
       naehrwerte={{ kalorien: 285, kohlenhydrate: 40, protein: 12, fett: 9, ballaststoffe: 1 }}
       tipps={[

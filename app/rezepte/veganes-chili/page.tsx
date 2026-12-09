@@ -48,7 +48,7 @@ export default function VeganesChiliPage() {
         'Alle Gewürze (Paprika edelsüß und scharf, Kreuzkümmel, Chili, Salz, Pfeffer) einrühren und kurz mit anrösten – 1 Minute.',
         'Tomaten (gehackt + passiert) und Gemüsebrühe dazugeben. Aufkochen.',
         'Kidneybohnen und Mais unterrühren. Bei niedriger Hitze 15–20 Minuten köcheln lassen. Gelegentlich umrühren.',
-        'Abschmecken – ggf. mehr Chili oder Salz. Mit Reis oder Tortilla-Chips servieren.',
+        'Abschmecken – ggf. mehr Chili oder Salz. Mit Reis oder Tortilla-Chips und einem Klecks saurer Sahne oder veganem Joghurt servieren.',
       ]}
       naehrwerte={{ kalorien: 345, kohlenhydrate: 38, protein: 21, fett: 9, ballaststoffe: 13 }}
       tipps={[

@@ -41,7 +41,7 @@ export default function WaffelnKlassischPage() {
         'Waffeleisen auf höchster Stufe vorheizen und leicht einfetten.',
         'Pro Waffel einen großzügigen Schöpflöffel Teig hineingeben, Deckel schließen.',
         'Ca. 4 Minuten backen bis die Waffel goldbraun ist und nicht mehr dampft – dann aufmachen.',
-        'Sofort servieren oder auf einem Gitter abkühlen lassen (damit sie knusprig bleiben).',
+        'Sofort mit Puderzucker und Zimt, frischen Erdbeeren, Ahornsirup oder Apfelmus servieren – oder auf einem Gitter abkühlen lassen, damit sie knusprig bleiben.',
       ]}
       naehrwerte={{ kalorien: 345, kohlenhydrate: 43, protein: 9, fett: 14, ballaststoffe: 2 }}
       tipps={[

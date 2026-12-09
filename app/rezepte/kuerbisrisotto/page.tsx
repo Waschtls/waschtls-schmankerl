@@ -31,6 +31,7 @@ export default function KuerbisrisottoPage() {
         '50 g Parmesan, gerieben',
         '2 EL Olivenöl',
         'Salz, Pfeffer, Muskatnuss',
+        'Spritzer Zitronensaft (optional)',
         'Frische Petersilie zum Garnieren',
       ]}
       naehrwerte={{

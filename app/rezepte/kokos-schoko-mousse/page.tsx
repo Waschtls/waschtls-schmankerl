@@ -34,6 +34,7 @@ export default function KokosSchokoMoussePage() {
         '400 g Kokosmilch (Vollfett, aus der Dose)',
         '90 g Datteln (entsteint, weich)',
         '45 g Backkakao (ungesüßt, naturreines Kakaopulver)',
+        'Optional: frische Beeren oder Kokosflocken zum Toppen',
       ]}
       zubereitung={[
         'Datteln falls nötig 10 Minuten in warmem Wasser einweichen, damit sie weich genug zum Pürieren sind.',

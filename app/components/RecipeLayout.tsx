@@ -133,6 +133,8 @@ export default function RecipeLayout({
       {/* ── JSON-LD ── */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(recipeJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      {/* Maschinenlesbare Rezeptdaten für die App (Single Source of Truth: diese Seite) */}
+      <script type="application/json" id="ws-app-data" dangerouslySetInnerHTML={{ __html: JSON.stringify({ v: 1, title, kat, minuten, portionen, einheit, portionenSchritt: portionenSchritt ?? 1, tagline, heroImage: heroImage ?? null, zutaten, zubereitung, tipps: tipps ?? [], infoBox: infoBox ?? null }).replace(/</g, '\\u003c') }} />
 
       {/* ── HERO ── */}
       <section style={{

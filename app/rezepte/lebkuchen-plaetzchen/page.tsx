@@ -59,7 +59,7 @@ export default function LebkuchenPlaetzchen() {
         'Arbeitsfläche und Nudelholz mit Puderzucker (kein Mehl) bestäuben, Teig ca. 5–6 mm dick ausrollen.',
         'Formen ausstechen, auf die Bleche legen (2–3 cm Abstand). Restlichen Teig im Kühlschrank lassen.',
         '9–11 Min. backen bis die Mitte nicht mehr glänzt. Nicht zu lange – sie werden beim Abkühlen noch fester.',
-        '5 Min. auf dem Blech abkühlen lassen, dann auf ein Gitter umsetzen. Erst wenn vollständig ausgekühlt verzieren.',
+        '5 Min. auf dem Blech abkühlen lassen, dann auf ein Gitter umsetzen. Erst wenn vollständig ausgekühlt mit Royal Icing verzieren.',
       ]}
       tipps={[
         'Puderzucker statt Mehl zum Ausrollen verhindert Ankleben ohne den Teig zu trocken zu machen.',
