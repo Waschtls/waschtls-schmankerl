@@ -28,6 +28,7 @@ export default function ApfelringeFrischkaesePage() {
         '2–3 EL Frischkäse natur',
         'Optional Toppings: Blaubeeren, Himbeeren, Bananenscheiben',
         'Optional: Kokosraspeln, Hanfsamen oder ein Hauch Zimt',
+        'Optional: Spritzer Zitronensaft (gegen Braunwerden)',
       ]}
       naehrwerte={{
         kalorien: 130,

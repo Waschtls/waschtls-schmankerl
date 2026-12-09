@@ -39,6 +39,7 @@ export default function BananenwaffelnDattelnPage() {
         '70 g Datteln (entsteint, weich)',
         '2 Eier',
         '120 g Hafermilch oder normale Milch',
+        'Etwas Kokosöl oder Butter für das Waffeleisen',
         '— Zum Toppen',
         'Veganer Joghurt oder normaler Joghurt',
         'Frische Erdbeeren',
