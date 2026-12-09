@@ -26,7 +26,7 @@ export default function MilchreisKokosPage() {
         '200 g Milchreis (Rundkornreis)',
         '400 ml Kokosmilch',
         '300 ml Milch (oder laktosefrei)',
-        '3 EL Zucker oder Honig',
+        '3 EL Zucker oder Honig (Honig erst ab 1 Jahr)',
         '1 Prise Salz',
         '1 TL Vanilleextrakt',
       ]}

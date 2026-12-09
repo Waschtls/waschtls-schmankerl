@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Zöliakie in Kita & Schule – Musterbrief & Checklisten | Waschtls Schmankerl',
+  title: 'Zöliakie in Kita & Schule – Musterbrief & Checklisten',
   description:
     'Wie informierst du Erzieher und Lehrer über Zöliakie? Mit Musterbrief, Checkliste für den ersten Tag und Tipps für Geburtstage – praktisch und kopierbereit.',
 };

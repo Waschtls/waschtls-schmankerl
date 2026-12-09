@@ -170,7 +170,7 @@ export default function GlutenfreicheLebensmittelPage() {
               🌾 Und Hafer?
             </p>
             <p style={{ margin: '0 0 0.6rem', fontSize: '0.88rem', lineHeight: 1.75 }}>
-              Reiner Hafer enthält kein Gluten. Das Problem: Im normalen Anbau werden dieselben
+              Hafer enthält kein Weizengluten, sondern das verwandte Eiweiß Avenin – rechtlich zählt er deshalb zu den glutenhaltigen Getreiden. Das größere Problem: Im normalen Anbau werden dieselben
               Maschinen, Felder und Lagerräume wie für Weizen, Gerste und Roggen verwendet –
               Kreuzkontamination ist die Regel, nicht die Ausnahme.
             </p>

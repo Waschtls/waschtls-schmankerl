@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Frozen Banana Bites – glutenfreies Eis ohne Maschine | Waschtls Schmankerl',
+  title: 'Frozen Banana Bites – glutenfreies Eis ohne Maschine',
   description: 'Gefrorene Quark-Bananen-Häppchen mit Schokolade – nur 83 kcal, glutenfrei, kein Backofen, kein Eis-Maker. Kinder lieben sie.',
 };
 

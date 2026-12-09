@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Gluten – wo niemand es vermutet | Waschtls Schmankerl',
+  title: 'Gluten – wo niemand es vermutet',
   description:
     'Von Play-Doh bis Zahnpasta, von Hostien bis Frittierfett: Wo überall Gluten drinsteckt, obwohl man es nicht erwarten würde – die vollständige Übersicht.',
 };

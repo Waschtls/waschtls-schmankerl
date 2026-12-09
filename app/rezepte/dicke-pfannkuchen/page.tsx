@@ -1,7 +1,7 @@
 import RecipeLayout from '@/app/components/RecipeLayout';
 
 export const metadata = {
-  title: 'Pancakes glutenfrei – Waschtls Schmankerl',
+  title: 'Pancakes glutenfrei',
   description: 'Fluffige, dicke Pancakes – glutenfrei, mit steif geschlagenem Eiweiß extra luftig. Mit Erdbeeren, Blaubeeren und Ahornsirup.',
 };
 

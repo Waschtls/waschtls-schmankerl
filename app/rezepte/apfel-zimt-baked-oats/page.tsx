@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Apfel-Zimt Baked Oats (glutenfrei) – Waschtls Schmankerl',
+  title: 'Apfel-Zimt Baked Oats (glutenfrei)',
   description: 'Gebackene Haferflocken mit Apfel und Zimt – glutenfreies Frühstück, 44g Eiweiß, in 40 Minuten fertig.',
 };
 

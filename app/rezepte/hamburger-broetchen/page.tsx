@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Hamburger Brötchen – Waschtls Schmankerl',
+  title: 'Glutenfreie Hamburger Brötchen',
   description: 'Weiche, goldbraune Hamburger Brötchen ohne Gluten – mit Flohsamenschalen und Vollkornreismehl. Mit Sesam, einfrierbar.',
 };
 

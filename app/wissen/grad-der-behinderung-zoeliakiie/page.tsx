@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'GdB bei Zöliakie – was bringt der Antrag wirklich? | Waschtls Schmankerl',
+  title: 'GdB bei Zöliakie – was bringt der Antrag wirklich?',
   description:
     'GdB 20 bei Zöliakie – was steckt dahinter, was bringt er konkret (Spoiler: weniger als erwartet), und wie lief der Antrag bei uns in Bayern. Ehrlicher Erfahrungsbericht, kein Rechtsrat.',
 };

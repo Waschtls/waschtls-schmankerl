@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Bananenwaffeln mit Datteln (glutenfrei, ohne Zucker) | Waschtls Schmankerl',
+  title: 'Bananenwaffeln mit Datteln (glutenfrei, ohne Zucker)',
   description:
     'Glutenfreie Waffeln aus gemahlenen Haferflocken und Mandeln – natürlich gesüßt mit Datteln und Banane, ohne raffinierten Zucker. In 30 Minuten fertig.',
 };

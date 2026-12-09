@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Kokos-Schoko-Mousse (glutenfrei, zuckerfrei) | Waschtls Schmankerl',
+  title: 'Kokos-Schoko-Mousse (glutenfrei, zuckerfrei)',
   description:
     'Cremiges Schokoladen-Mousse aus nur 3 Zutaten – Kokosmilch, Datteln und Backkakao. Vegan, glutenfrei, ohne raffinierten Zucker. In 5 Minuten gemacht, 2 Stunden kühlen.',
 };

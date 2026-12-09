@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Flammkuchen-Ofenpfannkuchen – Waschtls Schmankerl',
+  title: 'Glutenfreie Flammkuchen-Ofenpfannkuchen',
   description: 'Herzhafter Quark-Fladen im Flammkuchen-Stil – glutenfrei, nur 113 kcal pro Stück, in 30 Minuten fertig.',
 };
 

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Quark-Gemüse-Fladen – Waschtls Schmankerl',
+  title: 'Glutenfreie Quark-Gemüse-Fladen',
   description: 'Saftige Quark-Fladen mit Paprika und Käse – hochprotein, glutenfrei und in 30 Minuten fertig.',
 };
 

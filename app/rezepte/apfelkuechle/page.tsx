@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Apfelküchle glutenfrei – klassisches Schmalzgebäck | Waschtls Schmankerl',
+  title: 'Apfelküchle glutenfrei – klassisches Schmalzgebäck',
   description: 'Glutenfreie Apfelküchle wie vom Jahrmarkt – Apfelscheiben in Ausbackteig, goldbraun ausgebacken, mit Puderzucker und Zimt. Ohne Rum, kinderfreundlich.',
 };
 

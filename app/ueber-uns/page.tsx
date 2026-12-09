@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Über uns – Waschtls Schmankerl',
+  title: 'Über uns',
   description:
     'Eine Augsburger Familie, ein Kind mit Zöliakie – wie wir gelernt haben, das glutenfreie Leben in Küche, Kita, Schule und Urlaub zu meistern.',
 };

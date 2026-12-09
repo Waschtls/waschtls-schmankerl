@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Kreuzverunreinigung bei Zöliakie – Für Eltern, Großeltern & Freunde | Waschtls Schmankerl',
+  title: 'Kreuzverunreinigung bei Zöliakie – Für Eltern, Großeltern & Freunde',
   description:
     'Was ist Kreuzverunreinigung bei Zöliakie, warum reichen Spuren für eine Reaktion – und wie erklärt man das Großeltern und Freunden? Alles was Familien wissen müssen.',
 };

@@ -1,7 +1,7 @@
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata = {
-  title: 'Schokoladen-Granola (glutenfrei) | Waschtls Schmankerl',
+  title: 'Schokoladen-Granola (glutenfrei)',
   description: 'Knuspriges glutenfreies Granola mit Kokosfett, Ahornsirup und Schokomus – vegan, milchfrei, in 20 Minuten fertig. Perfekt mit Joghurt oder Skyr.',
 };
 

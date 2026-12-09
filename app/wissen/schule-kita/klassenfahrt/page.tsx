@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Klassenfahrt mit Zöliakie – so klappt es | Waschtls Schmankerl',
+  title: 'Klassenfahrt mit Zöliakie – so klappt es',
   description:
     'Wie bereitet man eine Klassenfahrt mit einem Kind mit Zöliakie vor? Gespräch mit Lehrern, Packliste, sichere Snacks, Notfallplan – aus dem Alltag einer Zöliakie-Familie.',
 };

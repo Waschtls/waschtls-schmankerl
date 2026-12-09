@@ -54,9 +54,9 @@ export default function ZaehneZoeliakiePage() {
               📊 Was Studien zeigen
             </p>
             <p style={{ margin: 0, fontSize: '0.9rem', lineHeight: 1.8 }}>
-              Laut einer Studie im Fachjournal <em>Nutrients</em> (PMC, 2023) haben <strong>40–50 % aller
-              Kinder mit Zöliakie</strong> Zahnschmelzdefekte – verglichen mit 5–10 % in der
-              Allgemeinbevölkerung. Das <strong>National Institute of Diabetes and Digestive and
+              Studien finden bei <strong>etwa 40–50 % der
+              Kinder mit Zöliakie</strong> Zahnschmelzdefekte – je nach Studie schwanken die Werte stark,
+              und auch bei Kindern ohne Zöliakie kommen Defekte vor, nur deutlich seltener. Das <strong>National Institute of Diabetes and Digestive and
               Kidney Diseases (NIDDK)</strong> der USA nennt Zahnschmelzdefekte ausdrücklich als
               klinisches Erkennungsmerkmal von Zöliakie. Die <strong>Celiac Disease Foundation</strong>
               listet Zahnprobleme als einen der häufig übersehenen, sogenannten „silent" Symptome

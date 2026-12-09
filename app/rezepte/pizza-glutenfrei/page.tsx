@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RecipeLayout from '../../components/RecipeLayout';
 
 export const metadata: Metadata = {
-  title: 'Glutenfreie Neapolitanische Pizza – 8 Ballen | Waschtls Schmankerl',
+  title: 'Glutenfreie Neapolitanische Pizza – 8 Ballen',
   description: 'Glutenfreie Pizza im neapolitanischen Stil – 8 Ballen à 310 g, echter Hefeteig, mit dem Ooni gebacken. Ausgebreitet mit den Händen, kein Nudelholz.',
 };
 
