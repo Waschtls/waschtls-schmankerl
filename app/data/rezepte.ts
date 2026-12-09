@@ -153,6 +153,15 @@ export const REZEPTE: Rezept[] = [
     published: '2025-05', beliebtheit: 9,
   },
   {
+    slug: 'gemuese-nuggets',
+    title: 'Gemüse-Nuggets',
+    desc: 'Aus Bohnen, Gemüse und Käse – im Ofen gebacken, roh einfrierbar.',
+    time: '45 Min.', kat: 'mittagessen', tags: ['snacks'],
+    emoji: '🥕', image: '/images/gemuese-nuggets.jpg', naturalGf: false, beikost: false, kind: true,
+    vegetarisch: true, vegan: false, zuckerfrei: true, milchfrei: false, eierfrei: false,
+    published: '2026-12', beliebtheit: 7,
+  },
+  {
     slug: 'reiberdatschi-kartoffelpuffer',
     title: 'Reiberdatschi',
     desc: 'Bayerische Kartoffelpuffer – von Natur aus GF, knusprig, mit Apfelmus.',

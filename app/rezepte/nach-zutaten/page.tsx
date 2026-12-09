@@ -132,6 +132,11 @@ const RECIPES: RecipeEntry[] = [
     keyIngredients: ['Hähnchenbrust', 'GF Paniermehl', 'Eier', 'GF Mehlmischung'],
   },
   {
+    title: 'Gemüse-Nuggets', slug: '/rezepte/gemuese-nuggets',
+    kat: 'Mittagessen', minuten: 45, naturalGf: false, beikost: false,
+    keyIngredients: ['Weiße Bohnen', 'Karotte', 'Zucchini', 'Süßkartoffel', 'GF Panko'],
+  },
+  {
     title: 'Reiberdatschi', slug: '/rezepte/reiberdatschi-kartoffelpuffer',
     kat: 'Mittagessen', minuten: 30, naturalGf: true, beikost: false,
     keyIngredients: ['Kartoffeln', 'Eier', 'Zwiebel'],

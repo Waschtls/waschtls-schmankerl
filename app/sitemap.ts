@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'spaghetti-bolognese',
     'fleischkuechle',
     'chicken-nuggets-selbstgemacht',
+    'gemuese-nuggets',
     'reiberdatschi-kartoffelpuffer',
     'schnitzel-kartoffelbrei',
     'kaesspatzen',
