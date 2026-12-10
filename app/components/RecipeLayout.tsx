@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import PortionenScaler from './PortionenScaler';
 import SocialShare from './SocialShare';
+import anpassungen from '@/app/data/anpassungen.json';
 
 const SITE_URL = 'https://www.waschtls-schmankerl.de';
 
@@ -54,7 +55,7 @@ type NwItem   = { label: string; value: string; accent?: boolean };
 
 // ── Komponente ────────────────────────────────────────────────────────────────
 
-export default function RecipeLayout({
+function RecipeLayoutBase({
   slug, title, kat, badges, breadcrumbParent, tagline, useCases,
   minuten, portionen, einheit = 'Portionen', portionenSchritt, schwierigkeit, publishDate,
   zeitplan, warum, heroImage,
@@ -522,4 +523,28 @@ export default function RecipeLayout({
       `}</style>
     </div>
   );
+}
+
+// ── Anpassungen aus der App ───────────────────────────────────────────────────
+// app/data/anpassungen.json wird von der App-Freigabe geschrieben (Slug -> geänderte Felder).
+// Nur diese Felder werden überschrieben, alles andere bleibt, wie es im Code steht.
+type Anpassung = {
+  minuten?: number; portionen?: number; einheit?: string; tagline?: string;
+  zutaten?: string[]; zubereitung?: string[]; tipps?: string[]; infoBox?: string;
+};
+const strList = (v: unknown): string[] | undefined =>
+  Array.isArray(v) && v.length > 0 && v.every(x => typeof x === 'string' && x.trim() !== '') ? (v as string[]) : undefined;
+
+export default function RecipeLayout(props: RecipeLayoutProps) {
+  const a = (props.slug ? (anpassungen as Record<string, Anpassung>)[props.slug] : undefined) ?? {};
+  const merged: RecipeLayoutProps = { ...props };
+  if (typeof a.minuten === 'number' && a.minuten > 0) merged.minuten = a.minuten;
+  if (typeof a.portionen === 'number' && a.portionen > 0) merged.portionen = a.portionen;
+  if (typeof a.einheit === 'string' && a.einheit.trim()) merged.einheit = a.einheit.trim();
+  if (typeof a.tagline === 'string' && a.tagline.trim()) merged.tagline = a.tagline.trim();
+  if (typeof a.infoBox === 'string') merged.infoBox = a.infoBox.trim() || undefined;
+  merged.zutaten = strList(a.zutaten) ?? props.zutaten;
+  merged.zubereitung = strList(a.zubereitung) ?? props.zubereitung;
+  if (Array.isArray(a.tipps)) merged.tipps = strList(a.tipps) ?? [];
+  return <RecipeLayoutBase {...merged} />;
 }
