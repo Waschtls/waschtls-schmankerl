@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function ApfelZimtBakedOats() {
   return (
     <RecipeLayout
+      slug="apfel-zimt-baked-oats"
       title="Apfel-Zimt Baked Oats"
       kat="Frühstück"
       badges={[

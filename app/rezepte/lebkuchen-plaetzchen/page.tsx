@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function LebkuchenPlaetzchen() {
   return (
     <RecipeLayout
+      slug="lebkuchen-plaetzchen"
       title="Lebkuchen-Plätzchen (glutenfrei)"
       kat="Backen"
       badges={[

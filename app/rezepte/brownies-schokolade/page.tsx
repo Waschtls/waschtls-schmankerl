@@ -8,6 +8,7 @@ export const metadata = {
 export default function BrowniesSchokoladePage() {
   return (
     <RecipeLayout
+      slug="brownies-schokolade"
       title="Brownies (Schokolade)"
       kat="Backen"
       badges={[

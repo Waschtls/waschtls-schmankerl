@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function Schokoladenkuchen() {
   return (
     <RecipeLayout
+      slug="schokoladenkuchen-mandelmehl"
       title="Schokoladenkuchen (Mandelmehl)"
       kat="Backen"
       badges={[

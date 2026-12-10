@@ -8,6 +8,7 @@ export const metadata = {
 export default function WaffelnKlassischPage() {
   return (
     <RecipeLayout
+      slug="waffeln-klassisch"
       title="Waffeln (klassisch)"
       kat="Frühstück"
       badges={[

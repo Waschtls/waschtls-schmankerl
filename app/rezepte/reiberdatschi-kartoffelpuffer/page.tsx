@@ -8,6 +8,7 @@ export const metadata = {
 export default function ReiberdatschiPage() {
   return (
     <RecipeLayout
+      slug="reiberdatschi-kartoffelpuffer"
       title="Reiberdatschi (Kartoffelpuffer)"
       kat="Mittagessen"
       badges={[

@@ -8,6 +8,7 @@ export const metadata = {
 export default function DickePfannkuchenPage() {
   return (
     <RecipeLayout
+      slug="dicke-pfannkuchen"
       title="Pancakes"
       kat="Frühstück"
       badges={[

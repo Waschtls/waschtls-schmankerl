@@ -8,6 +8,7 @@ export const metadata = {
 export default function SemmelknoedelPage() {
   return (
     <RecipeLayout
+      slug="semmelknoedel"
       title="Semmelknödel (glutenfrei)"
       kat="Grundrezepte"
       badges={[

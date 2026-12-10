@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function Apfelkuechle() {
   return (
     <RecipeLayout
+      slug="apfelkuechle"
       title="Apfelküchle (glutenfrei)"
       kat="Backen"
       badges={[

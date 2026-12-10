@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function FrozenBananaBites() {
   return (
     <RecipeLayout
+      slug="frozen-banana-bites"
       title="Frozen Banana Bites"
       kat="Dessert"
       badges={[

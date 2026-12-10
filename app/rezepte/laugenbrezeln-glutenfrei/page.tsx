@@ -8,6 +8,7 @@ export const metadata = {
 export default function LaugenbrezelnGlutenfreibPage() {
   return (
     <RecipeLayout
+      slug="laugenbrezeln-glutenfrei"
       title="Laugenbrezeln (glutenfrei)"
       kat="Backen"
       badges={[

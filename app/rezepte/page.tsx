@@ -291,19 +291,24 @@ export default function RezeptePage() {
                     <img
                       src={image}
                       alt={title}
+                      loading="lazy"
+                      style={{
+                        width: '100%', height: 'auto', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: '8px',
+                        display: 'block', marginBottom: '0.75rem',
+                      }}
+                    />
+                  ) : (
+                    <img
+                      src={`/zeichnungen/${slug}.webp`}
+                      alt=""
+                      width={800}
+                      height={600}
+                      loading="lazy"
                       style={{
                         width: '100%', height: 'auto', borderRadius: '8px',
                         display: 'block', marginBottom: '0.75rem',
                       }}
                     />
-                  ) : (
-                    <div style={{
-                      fontSize: '2.5rem', textAlign: 'center',
-                      background: 'var(--cream-dark)', borderRadius: '8px',
-                      padding: '1rem', marginBottom: '0.75rem',
-                    }}>
-                      {emoji}
-                    </div>
                   )}
                   <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap', marginBottom: '0.5rem', alignItems: 'center' }}>
                     <span style={{ fontSize: '0.75rem', color: 'var(--text-light)' }}>⏱ {time}</span>

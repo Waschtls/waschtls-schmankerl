@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 export default function AvocadoSchokoCreméPage() {
   return (
     <RecipeLayout
+      slug="avocado-schoko-creme"
       title="Avocado-Schoko-Creme"
       kat="Dessert / Beikost"
       badges={[

@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function QuarkGemuseFladen() {
   return (
     <RecipeLayout
+      slug="quark-gemuese-fladen"
       title="Quark-Gemüse-Fladen"
       kat="Abendessen"
       badges={[

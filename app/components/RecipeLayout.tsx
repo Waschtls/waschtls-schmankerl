@@ -21,6 +21,7 @@ type ZeitplanItem = { label: string; value: string; icon: string };
 type RelatedRecipe = { title: string; slug: string; emoji: string; time: string };
 
 type RecipeLayoutProps = {
+  slug?: string;                 // Ordnername des Rezepts – für die gezeichnete Illustration aus der App
   title: string;
   kat: string;
   badges: RecipeBadge[];
@@ -54,7 +55,7 @@ type NwItem   = { label: string; value: string; accent?: boolean };
 // ── Komponente ────────────────────────────────────────────────────────────────
 
 export default function RecipeLayout({
-  title, kat, badges, breadcrumbParent, tagline, useCases,
+  slug, title, kat, badges, breadcrumbParent, tagline, useCases,
   minuten, portionen, einheit = 'Portionen', portionenSchritt, schwierigkeit, publishDate,
   zeitplan, warum, heroImage,
   zutaten, zubereitung, naehrwerte, infoBox, tipps,
@@ -146,7 +147,8 @@ export default function RecipeLayout({
             background: 'rgba(27,67,50,0.93)',
             borderRadius: '16px',
             padding: '1.75rem 2rem',
-          } : {}}>
+          } : { display: 'flex', alignItems: 'center', gap: '2rem', flexWrap: 'wrap' }}>
+          <div style={{ flex: '1 1 320px', minWidth: 0 }}>
           {/* Breadcrumb */}
           <div className="breadcrumb" style={{ color: 'var(--mint)' }}>
             <Link href="/" style={{ color: 'var(--mint)' }}>Startseite</Link> ›{' '}
@@ -201,6 +203,17 @@ export default function RecipeLayout({
               ↓ Direkt zum Rezept
             </a>
           </div>
+          </div>
+          {/* Gezeichnete Illustration aus der App – nur wenn es kein Foto gibt */}
+          {!heroImage && slug && (
+            <img
+              src={`/zeichnungen/${slug}.webp`}
+              alt=""
+              width={800}
+              height={600}
+              style={{ flex: '0 1 340px', width: '100%', maxWidth: '340px', height: 'auto', borderRadius: '14px', display: 'block' }}
+            />
+          )}
           </div>
         </div>
       </section>
@@ -482,7 +495,8 @@ export default function RecipeLayout({
                       background: 'var(--cream-dark)', border: '1.5px solid var(--border)',
                       transition: 'border-color 0.15s',
                     }}>
-                      <div style={{ fontSize: '1.5rem', marginBottom: '0.4rem' }}>{r.emoji}</div>
+                      <img src={`/zeichnungen/${r.slug}.webp`} alt="" width={800} height={600} loading="lazy"
+                        style={{ width: '100%', height: 'auto', borderRadius: '8px', display: 'block', marginBottom: '0.5rem' }} />
                       <div style={{ fontSize: '0.85rem', fontWeight: 700, color: 'var(--green-deep)', lineHeight: 1.3, marginBottom: '0.25rem' }}>
                         {r.title}
                       </div>

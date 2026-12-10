@@ -8,6 +8,7 @@ export const metadata = {
 export default function GranolaPage() {
   return (
     <RecipeLayout
+      slug="granola"
       title="Schokoladen-Granola"
       kat="Frühstück"
       publishDate="2025"

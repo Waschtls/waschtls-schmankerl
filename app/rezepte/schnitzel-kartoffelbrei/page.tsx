@@ -8,6 +8,7 @@ export const metadata = {
 export default function SchnitzelPage() {
   return (
     <RecipeLayout
+      slug="schnitzel-kartoffelbrei"
       title="Schnitzel mit Kartoffelbrei"
       kat="Abendessen"
       badges={[

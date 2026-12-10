@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 export default function BananenwaffelnDattelnPage() {
   return (
     <RecipeLayout
+      slug="bananenwaffeln-datteln"
       title="Bananenwaffeln mit Datteln"
       kat="Frühstück / Dessert"
       badges={[

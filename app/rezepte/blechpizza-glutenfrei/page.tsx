@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function Blechpizza() {
   return (
     <RecipeLayout
+      slug="blechpizza-glutenfrei"
       title="Blechpizza glutenfrei"
       kat="Abendessen"
       badges={[

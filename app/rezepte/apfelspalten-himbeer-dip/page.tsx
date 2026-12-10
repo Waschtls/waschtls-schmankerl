@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 export default function ApfelspaltenHimbeerDipPage() {
   return (
     <RecipeLayout
+      slug="apfelspalten-himbeer-dip"
       title="Apfelspalten mit Himbeer-Dip"
       kat="Snacks"
       badges={[

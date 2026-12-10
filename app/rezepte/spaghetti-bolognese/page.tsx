@@ -8,6 +8,7 @@ export const metadata = {
 export default function SpaghettiBoloPage() {
   return (
     <RecipeLayout
+      slug="spaghetti-bolognese"
       title="Spaghetti Bolognese"
       kat="Mittagessen"
       badges={[

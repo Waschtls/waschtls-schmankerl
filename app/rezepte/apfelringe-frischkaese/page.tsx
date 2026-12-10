@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 export default function ApfelringeFrischkaesePage() {
   return (
     <RecipeLayout
+      slug="apfelringe-frischkaese"
       title="Apfelringe mit Frischkäse"
       kat="Snacks"
       badges={[

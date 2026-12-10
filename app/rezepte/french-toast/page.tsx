@@ -8,6 +8,7 @@ export const metadata = {
 export default function FrenchToastPage() {
   return (
     <RecipeLayout
+      slug="french-toast"
       title="French Toast"
       kat="Frühstück"
       badges={[

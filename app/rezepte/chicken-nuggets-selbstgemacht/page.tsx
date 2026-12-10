@@ -8,6 +8,7 @@ export const metadata = {
 export default function ChickenNuggetsSelbstgemachtPage() {
   return (
     <RecipeLayout
+      slug="chicken-nuggets-selbstgemacht"
       title="Chicken Nuggets (selbstgemacht)"
       kat="Mittagessen"
       badges={[

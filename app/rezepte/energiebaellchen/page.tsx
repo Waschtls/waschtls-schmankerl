@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 export default function EnergiebaellchenPage() {
   return (
     <RecipeLayout
+      slug="energiebaellchen"
       title="Energiebällchen"
       kat="Snacks"
       badges={[

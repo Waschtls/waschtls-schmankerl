@@ -8,6 +8,7 @@ export const metadata = {
 export default function GemueseNuggetsPage() {
   return (
     <RecipeLayout
+      slug="gemuese-nuggets"
       title="Gemüse-Nuggets"
       kat="Mittagessen"
       badges={[

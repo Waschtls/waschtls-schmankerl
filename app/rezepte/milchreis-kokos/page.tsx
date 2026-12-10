@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 export default function MilchreisKokosPage() {
   return (
     <RecipeLayout
+      slug="milchreis-kokos"
       title="Kokos-Milchreis"
       kat="Dessert"
       badges={[

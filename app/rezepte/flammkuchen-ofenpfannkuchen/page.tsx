@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function FlammkuchenOfenpfannkuchen() {
   return (
     <RecipeLayout
+      slug="flammkuchen-ofenpfannkuchen"
       title="Flammkuchen-Ofenpfannkuchen"
       kat="Abendessen"
       badges={[

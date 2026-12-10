@@ -8,6 +8,7 @@ export const metadata = {
 export default function GrundrezeptHefeteigSuessPage() {
   return (
     <RecipeLayout
+      slug="grundrezept-hefeteig-suess"
       title="Grundrezept: Süßer Hefeteig (glutenfrei)"
       kat="Grundrezepte"
       badges={[

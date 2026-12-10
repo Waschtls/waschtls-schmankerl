@@ -8,6 +8,7 @@ export const metadata = {
 export default function RindergulaschPage() {
   return (
     <RecipeLayout
+      slug="rindergulasch"
       title="Rindergulasch"
       kat="Mittagessen"
       badges={[

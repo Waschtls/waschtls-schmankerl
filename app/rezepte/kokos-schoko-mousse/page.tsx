@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 export default function KokosSchokoMoussePage() {
   return (
     <RecipeLayout
+      slug="kokos-schoko-mousse"
       title="Kokos-Schoko-Mousse"
       kat="Dessert"
       badges={[

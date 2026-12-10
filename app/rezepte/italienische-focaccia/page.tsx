@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function ItalienischeFocaccia() {
   return (
     <RecipeLayout
+      slug="italienische-focaccia"
       title="Italienische Focaccia (glutenfrei)"
       kat="Brot & Hefeteig"
       badges={[

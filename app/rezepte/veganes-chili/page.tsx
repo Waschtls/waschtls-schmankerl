@@ -8,6 +8,7 @@ export const metadata = {
 export default function VeganesChiliPage() {
   return (
     <RecipeLayout
+      slug="veganes-chili"
       title="Veganes Chili con Carne"
       kat="Abendessen"
       badges={[

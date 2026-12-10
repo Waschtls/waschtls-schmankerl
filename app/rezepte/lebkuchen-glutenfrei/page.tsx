@@ -11,6 +11,7 @@ const AMAZON_TAG = 'waschtls-schmankerl-21';
 export default function LebkuchenGlutenfrei() {
   return (
     <RecipeLayout
+      slug="lebkuchen-glutenfrei"
       title="Lebkuchen (glutenfrei)"
       kat="Backen"
       badges={[

@@ -8,6 +8,7 @@ export const metadata = {
 export default function ZwetschgendatschiPage() {
   return (
     <RecipeLayout
+      slug="zwetschgendatschi"
       title="Zwetschgendatschi (glutenfrei)"
       kat="Backen"
       badges={[

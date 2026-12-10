@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function HotdogBroetchen() {
   return (
     <RecipeLayout
+      slug="hotdog-broetchen"
       title="Hot Dog Brötchen (glutenfrei)"
       kat="Brot & Hefeteig"
       badges={[

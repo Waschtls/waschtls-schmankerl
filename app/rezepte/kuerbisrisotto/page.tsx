@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 export default function KuerbisrisottoPage() {
   return (
     <RecipeLayout
+      slug="kuerbisrisotto"
       title="Kürbisrisotto"
       kat="Mittagessen"
       badges={[

@@ -8,6 +8,7 @@ export const metadata = {
 export default function KaesspatzenPage() {
   return (
     <RecipeLayout
+      slug="kaesspatzen"
       title="Kässpatzen"
       kat="Abendessen"
       badges={[

@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function ProteinBagel() {
   return (
     <RecipeLayout
+      slug="protein-bagel"
       title="Protein-Bagel (glutenfrei)"
       kat="Frühstück"
       badges={[

@@ -8,6 +8,7 @@ export const metadata = {
 export default function LachskuechlerPage() {
   return (
     <RecipeLayout
+      slug="lachskuechler"
       title="Lachsküchler"
       kat="Mittagessen"
       badges={[

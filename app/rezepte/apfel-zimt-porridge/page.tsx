@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 export default function ApfelZimtPorridgePage() {
   return (
     <RecipeLayout
+      slug="apfel-zimt-porridge"
       title="Apfel-Zimt-Porridge"
       kat="Frühstück"
       badges={[

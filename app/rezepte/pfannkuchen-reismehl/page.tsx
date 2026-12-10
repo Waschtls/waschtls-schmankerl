@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function PfannkuchenReismehl() {
   return (
     <RecipeLayout
+      slug="pfannkuchen-reismehl"
       title="Pfannkuchen aus Reismehl"
       kat="Frühstück"
       badges={[

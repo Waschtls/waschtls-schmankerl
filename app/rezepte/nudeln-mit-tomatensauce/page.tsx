@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function NudelnMitTomatensauce() {
   return (
     <RecipeLayout
+      slug="nudeln-mit-tomatensauce"
       title="Nudeln mit Tomatensauce"
       kat="Mittagessen"
       badges={[
