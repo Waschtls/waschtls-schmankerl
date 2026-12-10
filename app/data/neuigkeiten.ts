@@ -15,6 +15,13 @@ export type Neuigkeit = {
 
 export const NEUIGKEITEN: Neuigkeit[] = [
   {
+    datum: 'Dezember 2026',
+    typ: 'Rezept',
+    titel: 'Gemüse-Nuggets',
+    desc: 'Aus Bohnen, Gemüse und Käse – im Ofen gebacken, roh einfrierbar.',
+    href: '/rezepte/gemuese-nuggets',
+  },
+  {
     datum: 'September 2026',
     typ: 'Wissen',
     titel: 'Klassenfahrt mit Zöliakie',
