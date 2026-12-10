@@ -75,7 +75,6 @@ export default function LebkuchenGlutenfrei() {
       }}
       warenkundeLink={{ label: 'Versteckte Glutenquellen: Worauf beim Einkauf achten', href: '/wissen/gluten-versteckte-quellen' }}
       relatedRecipes={[
-        { title: 'Lebkuchen-Plätzchen', slug: 'lebkuchen-plaetzchen', emoji: '🎄', time: '4 Std.' },
         { title: 'Schokoladenkuchen mit Mandelmehl', slug: 'schokoladenkuchen-mandelmehl', emoji: '🍫', time: '50 Min.' },
         { title: 'Brownies', slug: 'brownies-schokolade', emoji: '🍫', time: '40 Min.' },
       ]}

@@ -71,15 +71,6 @@ export const REZEPTE: Rezept[] = [
     image: '/images/pfannkuchen-klassisch.jpg',
   },
   {
-    slug: 'pfannkuchen-reismehl',
-    title: 'Pfannkuchen aus Reismehl',
-    desc: 'Hauchdünn und goldbraun – der Sonntagsklassiker, einfach mit Reismehl.',
-    time: '25 Min.', kat: 'fruehstueck', tags: ['dessert'],
-    emoji: '🥞', naturalGf: false, beikost: false, kind: true,
-    vegetarisch: true, vegan: false, zuckerfrei: false, milchfrei: false, eierfrei: false,
-    published: '2026-06', beliebtheit: 6,
-  },
-  {
     slug: 'apfel-zimt-porridge',
     title: 'Apfel-Zimt-Porridge',
     desc: 'Cremig, warm, 10 Minuten – perfekt für den Schulmorgen.',
@@ -281,15 +272,6 @@ export const REZEPTE: Rezept[] = [
     published: '2025-08', beliebtheit: 7,
   },
   {
-    slug: 'lebkuchen-plaetzchen',
-    title: 'Lebkuchen-Plätzchen',
-    desc: 'Würzig, weich und formstabil zum Ausstechen – Weihnachtsbäckerei mit Kindern.',
-    time: '4 Std.', kat: 'backen', tags: ['saisonal', 'dessert'],
-    emoji: '🎄', naturalGf: false, beikost: false, kind: true,
-    vegetarisch: true, vegan: false, zuckerfrei: false, milchfrei: false, eierfrei: false,
-    published: '2026-07', beliebtheit: 8,
-  },
-  {
     slug: 'lebkuchen-glutenfrei',
     title: 'Lebkuchen auf Oblaten',
     desc: 'Saftig nach Elisen-Art, ganz ohne Mehl – mit Kuvertüre oder Zuckerguss.',
@@ -454,24 +436,6 @@ export const REZEPTE: Rezept[] = [
     emoji: '🍏', naturalGf: true, beikost: true, kind: true,
     vegetarisch: true, vegan: true, zuckerfrei: true, milchfrei: true, eierfrei: true,
     published: '2026-01', beliebtheit: 6,
-  },
-  {
-    slug: 'apfelringe-frischkaese',
-    title: 'Apfelringe mit Frischkäse',
-    desc: 'Apfel in Ringe, Frischkäse drauf, Toppings nach Lust – der 5-Minuten-Snack für die Brotdose.',
-    time: '5 Min.', kat: 'snacks', tags: [],
-    emoji: '🍎', naturalGf: true, beikost: false, kind: true,
-    vegetarisch: true, vegan: false, zuckerfrei: true, milchfrei: false, eierfrei: true,
-    published: '2026-07', beliebtheit: 5,
-  },
-  {
-    slug: 'apfelspalten-himbeer-dip',
-    title: 'Apfelspalten mit Himbeer-Dip',
-    desc: 'Apfelspalten als Pommes, Himbeer-Dip als Ketchup – nur Obst, in 5 Minuten fertig.',
-    time: '5 Min.', kat: 'snacks', tags: ['dessert'],
-    emoji: '🍓', naturalGf: true, beikost: false, kind: true,
-    vegetarisch: true, vegan: true, zuckerfrei: true, milchfrei: true, eierfrei: true,
-    published: '2026-07', beliebtheit: 5,
   },
   // ── Grundrezepte ──
   {
