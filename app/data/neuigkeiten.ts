@@ -16,6 +16,34 @@ export type Neuigkeit = {
 export const NEUIGKEITEN: Neuigkeit[] = [
   {
     datum: 'Dezember 2026',
+    typ: 'Wissen',
+    titel: 'Zöliakie-Medikamente: Stand Dezember 2026',
+    desc: 'Zwei positive Phase-2-Studien, das Aus für die Enzym-Pille – ehrlich eingeordnet.',
+    href: '/wissen/zoeliakie-medikamente-stand-dezember-2026',
+  },
+  {
+    datum: 'Dezember 2026',
+    typ: 'Wissen',
+    titel: 'Diagnose bei Erwachsenen ohne Biopsie',
+    desc: 'Neue europäische Leitlinie – wichtig für Eltern und Geschwister.',
+    href: '/wissen/diagnose-erwachsene-ohne-biopsie',
+  },
+  {
+    datum: 'Dezember 2026',
+    typ: 'Wissen',
+    titel: 'Glutensensitivität: Ist es wirklich das Gluten?',
+    desc: 'Was eine große Lancet-Übersicht zeigt – und warum sie nicht für Zöliakie gilt.',
+    href: '/wissen/glutensensitivitaet-studienlage',
+  },
+  {
+    datum: 'Dezember 2026',
+    typ: 'Wissen',
+    titel: 'Politik & Kosten: Petition und Mehrkosten',
+    desc: 'Glutenfreies Essen in Kita und Schule, fehlender Kostenausgleich, Blick nach Italien.',
+    href: '/wissen/zoeliakie-politik-kosten',
+  },
+  {
+    datum: 'Dezember 2026',
     typ: 'Rezept',
     titel: 'Lebkuchen auf Oblaten',
     desc: 'Saftig nach Elisen-Art, ganz ohne Mehl – mit glutenfreien Oblaten, Kuvertüre oder Zuckerguss.',

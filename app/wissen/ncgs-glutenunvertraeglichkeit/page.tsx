@@ -62,6 +62,11 @@ export default function NcgsPage() {
             </p>
           </div>
 
+          <Link href="/wissen/glutensensitivitaet-studienlage" className="card card-link" style={{ display: 'block', marginBottom: '2rem', borderLeft: '4px solid var(--golden)' }}>
+            <strong>Neu: Was eine große Lancet-Übersicht von 2025 zeigt</strong>
+            <p style={{ margin: '0.4rem 0 0', fontSize: '0.875rem' }}>Nur ein kleiner Teil der Betroffenen reagiert im Blindtest wirklich auf Gluten →</p>
+          </Link>
+
           {/* Vergleichstabelle */}
           <h2 style={{ marginBottom: '0.75rem' }}>Der Unterschied: Zöliakie – NCGS – Weizenallergie</h2>
           <div style={{ overflowX: 'auto', marginBottom: '2rem' }}>

@@ -25,7 +25,7 @@ export default function NeueTherapien2026Page() {
             an den Bundestag — 2026 ist in der Zöliakie-Welt einiges in Bewegung.
           </p>
           <div style={{ marginTop: '1rem', display: 'inline-block', padding: '0.3rem 0.8rem', background: 'rgba(233,196,106,0.15)', border: '1px solid rgba(233,196,106,0.4)', borderRadius: '999px', fontSize: '0.75rem', color: 'var(--golden)', fontWeight: 600 }}>
-            Zuletzt aktualisiert: September 2026
+            Zuletzt aktualisiert: Dezember 2026 (Petition korrigiert)
           </div>
         </div>
       </section>
@@ -33,6 +33,12 @@ export default function NeueTherapien2026Page() {
       {/* Intro */}
       <section className="section" style={{ paddingBottom: '1rem' }}>
         <div className="container" style={{ maxWidth: '740px' }}>
+          <Link href="/wissen/zoeliakie-medikamente-stand-dezember-2026" className="card card-link" style={{ display: 'block', marginBottom: '1.5rem', borderLeft: '4px solid var(--terracotta)' }}>
+            <strong>Update Dezember 2026</strong>
+            <p style={{ margin: '0.4rem 0 0', fontSize: '0.875rem' }}>
+              Seit diesem Artikel gab es zwei positive Phase-2-Studien und das Aus für die Enzym-Pille TAK-062. Zum aktuellen Stand →
+            </p>
+          </Link>
           <h2 style={{ marginBottom: '0.75rem' }}>Warum die glutenfreie Diät allein nicht genug ist</h2>
           <p style={{ color: 'var(--text-mid)', lineHeight: 1.9 }}>
             Die glutenfreie Ernährung ist und bleibt die einzige bewährte Behandlung der Zöliakie —
@@ -136,10 +142,10 @@ export default function NeueTherapien2026Page() {
             läuft eine Petition an den Deutschen Bundestag.
           </p>
           <p style={{ color: 'var(--text-mid)', lineHeight: 1.9, marginBottom: '1.5rem' }}>
-            Worum geht es? Glutenfreie Lebensmittel sind teuer — erheblich teurer als normale
-            Produkte. In anderen europäischen Ländern gibt es Kostenerstattungen oder Zuschüsse
-            für Betroffene. In Deutschland nicht. Wer Zöliakie hat, zahlt die Mehrkosten aus
-            eigener Tasche — ein Leben lang, ohne Wahl.
+            Worum geht es? Die Petition fordert gesetzliche Rahmenbedingungen, damit es in der
+            Gemeinschaftsverpflegung verlässlich glutenfreie Alternativen gibt – also in Kitas,
+            Schulen, Krankenhäusern und Heimen. Heute hängt das vom Engagement der einzelnen
+            Einrichtung ab.
           </p>
           <div className="card" style={{ background: 'rgba(231,111,81,0.05)', border: '1.5px solid rgba(231,111,81,0.25)' }}>
             <h4 style={{ fontSize: '0.9rem', marginBottom: '0.75rem', color: 'var(--terracotta)' }}>
@@ -147,9 +153,9 @@ export default function NeueTherapien2026Page() {
             </h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1rem' }}>
               {[
-                'Bessere Kostenerstattung für glutenfreie Lebensmittel durch die Krankenkassen',
-                'Verbesserte Kennzeichnungspflicht bei Lebensmitteln — mehr Transparenz, weniger Ratestress',
-                'Mehr Forschungsförderung für Zöliakie in Deutschland',
+                'Verlässlich glutenfreies Essen in Kitas und Schulen',
+                'Glutenfreie Alternativen in Krankenhäusern und Pflegeheimen',
+                'Gesetzliche Rahmenbedingungen statt Glück und Einzelengagement',
               ].map((punkt, i) => (
                 <div key={i} style={{ display: 'flex', gap: '0.5rem', fontSize: '0.875rem', color: 'var(--text-mid)', lineHeight: 1.75 }}>
                   <span style={{ color: 'var(--terracotta)', fontWeight: 800, flexShrink: 0 }}>→</span>

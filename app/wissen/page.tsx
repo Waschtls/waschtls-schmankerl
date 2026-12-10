@@ -206,6 +206,38 @@ const themen: Thema[] = [
     tag: 'Schule',
     published: '2026-09', beliebtheit: 7,
   },
+  {
+    icon: '💉',
+    title: 'Zöliakie-Medikamente: Stand Dezember 2026',
+    desc: 'Erstmals zwei positive Phase-2-Studien, dazu das Aus für die Enzym-Pille. Was belegt ist und was nur angekündigt.',
+    href: '/wissen/zoeliakie-medikamente-stand-dezember-2026',
+    tag: 'Aktuell',
+    published: '2026-12', beliebtheit: 8,
+  },
+  {
+    icon: '🩸',
+    title: 'Diagnose bei Erwachsenen ohne Biopsie',
+    desc: 'Neue europäische Leitlinie: Unter 45 geht es jetzt auch per Bluttest. Wichtig für Eltern und Geschwister.',
+    href: '/wissen/diagnose-erwachsene-ohne-biopsie',
+    tag: 'Diagnose',
+    published: '2026-12', beliebtheit: 7,
+  },
+  {
+    icon: '🔎',
+    title: 'Glutensensitivität: Ist es wirklich das Gluten?',
+    desc: 'Eine Lancet-Übersicht zeigt: Nur ein kleiner Teil reagiert im Blindtest wirklich auf Gluten. Warum das nicht für Zöliakie gilt.',
+    href: '/wissen/glutensensitivitaet-studienlage',
+    tag: 'Aktuell',
+    published: '2026-12', beliebtheit: 7,
+  },
+  {
+    icon: '🏛️',
+    title: 'Politik & Kosten: Petition und Mehrkosten',
+    desc: 'Die DZG-Petition für glutenfreies Essen in Kita und Schule, fehlender Kostenausgleich und der Blick nach Italien.',
+    href: '/wissen/zoeliakie-politik-kosten',
+    tag: 'Aktuell',
+    published: '2026-12', beliebtheit: 7,
+  },
 ];
 
 type WissenSort = 'standard' | 'az' | 'za' | 'neu' | 'alt' | 'beliebt-desc' | 'beliebt-asc';
