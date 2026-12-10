@@ -1,6 +1,9 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { NEUIGKEITEN } from '@/app/data/neuigkeiten';
+import { REZEPTE } from '@/app/data/rezepte';
+import { WEIHNACHTEN, istWeihnachtszeit } from '@/app/data/saison';
+import { NurInWeihnachtszeit, Schnee } from '@/app/components/Weihnachten';
 
 export const metadata: Metadata = {
   title: "Waschtl's Schmankerl – Glutenfreie Rezepte aus Augsburg",
@@ -9,11 +12,17 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
+  const weihnachten = istWeihnachtszeit();
+  const weihnachtsRezepte = WEIHNACHTEN.rezepte
+    .map(({ slug, hinweis }) => ({ hinweis, r: REZEPTE.find(x => x.slug === slug) }))
+    .filter((x): x is { hinweis: string; r: (typeof REZEPTE)[number] } => !!x.r);
+
   return (
     <>
       {/* ── Hero ── */}
-      <section style={{ background: 'var(--green-deep)', padding: '3.5rem 0 3rem' }}>
-        <div className="container" style={{ maxWidth: '640px' }}>
+      <section style={{ background: 'var(--green-deep)', padding: '3.5rem 0 3rem', position: 'relative', overflow: 'hidden' }}>
+        {weihnachten && <Schnee />}
+        <div className="container" style={{ maxWidth: '640px', position: 'relative' }}>
           <span style={{
             display: 'inline-block', marginBottom: '1rem',
             fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.07em',
@@ -46,6 +55,58 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ── Weihnachten (verschwindet nach dem Enddatum in app/data/saison.ts von selbst) ── */}
+      {weihnachten && (
+        <NurInWeihnachtszeit>
+          <section style={{ background: '#fff', padding: '2.75rem 0 2.5rem', borderBottom: '3px solid var(--golden)' }}>
+            <div className="container">
+              <p style={{
+                fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.07em',
+                textTransform: 'uppercase', color: 'var(--terracotta)', margin: '0 0 0.4rem',
+              }}>
+                Weihnachten glutenfrei
+              </p>
+              <h2 style={{ margin: '0 0 0.5rem', fontSize: 'clamp(1.35rem, 3vw, 1.75rem)' }}>
+                Lebkuchen, Plätzchen und ein Festessen für alle
+              </h2>
+              <p style={{ margin: '0 0 1.75rem', maxWidth: '560px', fontSize: '0.92rem' }}>
+                Unsere Rezepte für die Feiertage – und worauf wir achten, wenn es zu Oma geht.
+              </p>
+
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: '1rem', marginBottom: '2rem' }}>
+                {weihnachtsRezepte.map(({ r, hinweis }) => (
+                  <Link key={r.slug} href={`/rezepte/${r.slug}`} className="card card-link" style={{ padding: '0.875rem' }}>
+                    <img
+                      src={r.image ?? `/zeichnungen/${r.slug}.webp`}
+                      alt={r.image ? r.title : ''}
+                      width={800}
+                      height={600}
+                      loading="lazy"
+                      style={{ width: '100%', height: 'auto', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: '8px', display: 'block', marginBottom: '0.7rem' }}
+                    />
+                    <span style={{ display: 'block', fontSize: '0.7rem', lineHeight: 1.35, fontWeight: 700, color: 'var(--terracotta)' }}>{hinweis}</span>
+                    <h3 style={{ fontSize: '0.95rem', margin: '0.15rem 0 0' }}>{r.title}</h3>
+                  </Link>
+                ))}
+              </div>
+
+              <div className="grid-3" style={{ gap: '1rem' }}>
+                {WEIHNACHTEN.tipps.map(t => (
+                  <Link key={t.titel} href={t.href} style={{
+                    display: 'block', textDecoration: 'none',
+                    background: 'var(--cream-dark)', borderRadius: '10px',
+                    borderLeft: '4px solid var(--terracotta)', padding: '0.9rem 1.1rem',
+                  }}>
+                    <strong style={{ display: 'block', color: 'var(--green-deep)', fontSize: '0.9rem', marginBottom: '0.25rem' }}>{t.titel}</strong>
+                    <span style={{ fontSize: '0.84rem', color: 'var(--text-mid)', lineHeight: 1.6 }}>{t.text}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        </NurInWeihnachtszeit>
+      )}
 
       {/* ── Neu auf der Seite ── */}
       <section style={{ background: '#fff', padding: '2.5rem 0', borderBottom: '1px solid var(--border)' }}>

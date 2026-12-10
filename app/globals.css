@@ -243,3 +243,17 @@ p:last-child { margin-bottom: 0; }
   /* Links ausschreiben */
   a[href^="http"]:after { content: " (" attr(href) ")"; font-size: 9pt; color: #555; }
 }
+
+/* ── Weihnachten: Schneefall im Kopfbereich ── */
+.schnee { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.schnee span {
+  position: absolute; top: -10px; border-radius: 50%; background: #fff;
+  animation-name: schneefall; animation-timing-function: linear; animation-iteration-count: infinite;
+}
+@keyframes schneefall {
+  from { transform: translate(0, -10px); }
+  to   { transform: translate(var(--drift, 0px), 420px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .schnee span { animation: none; top: auto; }
+}
