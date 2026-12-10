@@ -8,7 +8,6 @@ export const WEIHNACHTEN = {
   bis: '2027-01-06',
   rezepte: [
     { slug: 'lebkuchen-glutenfrei', hinweis: 'Ganz ohne Mehl' },
-    { slug: 'lebkuchen-plaetzchen', hinweis: 'Zum Ausstechen mit Kindern' },
     { slug: 'semmelknoedel', hinweis: 'Zum Festtagsbraten' },
     { slug: 'schokoladenkuchen-mandelmehl', hinweis: 'Für die Kaffeetafel' },
   ],

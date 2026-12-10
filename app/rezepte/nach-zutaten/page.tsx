@@ -66,11 +66,6 @@ const RECIPES: RecipeEntry[] = [
     keyIngredients: ['Haferflocken (GF)', 'Apfel', 'Milch', 'Eier', 'Backpulver'],
   },
   {
-    title: 'Pfannkuchen (Reismehl)', slug: '/rezepte/pfannkuchen-reismehl',
-    kat: 'Frühstück', minuten: 20, naturalGf: false, beikost: true,
-    keyIngredients: ['Reismehl', 'Eier', 'Milch'],
-  },
-  {
     title: 'Pfannkuchen (klassisch)', slug: '/rezepte/pfannkuchen-klassisch',
     kat: 'Frühstück', minuten: 25, naturalGf: false, beikost: true,
     keyIngredients: ['Schär Mix It', 'Eier', 'Milch'],
@@ -214,11 +209,6 @@ const RECIPES: RecipeEntry[] = [
     title: 'Zwetschgendatschi', slug: '/rezepte/zwetschgendatschi',
     kat: 'Backen', minuten: 60, naturalGf: false, beikost: false,
     keyIngredients: ['Schär Mix It', 'Hefe', 'Butter', 'Eier', 'Milch'],
-  },
-  {
-    title: 'Lebkuchen-Plätzchen', slug: '/rezepte/lebkuchen-plaetzchen',
-    kat: 'Backen', minuten: 45, naturalGf: false, beikost: false,
-    keyIngredients: ['GF Mehlmischung', 'Eier', 'Honig', 'Butter', 'Kakao'],
   },
   {
     title: 'Lebkuchen auf Oblaten', slug: '/rezepte/lebkuchen-glutenfrei',

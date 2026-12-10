@@ -59,7 +59,6 @@ export default function BananenbrotNutella() {
       relatedRecipes={[
         { title: 'Bananenmuffins', slug: 'bananenmuffins', emoji: '🧁', time: '30 Min.' },
         { title: 'Brownies', slug: 'brownies-schokolade', emoji: '🍫', time: '40 Min.' },
-        { title: 'Lebkuchen-Plätzchen', slug: 'lebkuchen-plaetzchen', emoji: '🎄', time: '4 Std.' },
       ]}
     />
   );

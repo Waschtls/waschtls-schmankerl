@@ -61,7 +61,6 @@ export default function Schokoladenkuchen() {
       relatedRecipes={[
         { title: 'Brownies', slug: 'brownies-schokolade', emoji: '🍫', time: '40 Min.' },
         { title: 'Bananenbrot mit Nutella', slug: 'bananenbrot-nutella', emoji: '🍌', time: '60 Min.' },
-        { title: 'Lebkuchen-Plätzchen', slug: 'lebkuchen-plaetzchen', emoji: '🎄', time: '4 Std.' },
       ]}
     />
   );
