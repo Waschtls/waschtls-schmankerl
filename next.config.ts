@@ -10,6 +10,16 @@ const nextConfig: NextConfig = {
       permanent: true,
     }));
   },
+  // Die Rezeptfotos sind öffentlich. Die App (andere Adresse) braucht die Freigabe,
+  // um sie in ein Rezept-PDF zu übernehmen.
+  async headers() {
+    return [
+      {
+        source: '/images/:path*',
+        headers: [{ key: 'Access-Control-Allow-Origin', value: '*' }],
+      },
+    ];
+  },
 };
 
 export default nextConfig;
