@@ -41,7 +41,7 @@ type RecipeLayoutProps = {
   naehrwerte: Naehrwerte;
   infoBox?: string;
   tipps?: string[];
-  affiliate?: { text: string };
+  affiliate?: { text: string; link?: string; linkLabel?: string }; // link = direkter Affiliate-Link (wird als „Anzeige“ markiert)
   warenkundeLink?: { label: string; href: string };
   relatedRecipes?: RelatedRecipe[];
   prev?: { title: string; href: string };
@@ -435,9 +435,16 @@ export default function RecipeLayout({
               <p style={{ margin: 0, fontSize: '0.875rem', color: 'var(--text-mid)', flex: 1 }}>
                 🛒 {affiliate.text}
               </p>
-              <Link href="/produkte" style={{ fontSize: '0.85rem', fontWeight: 700, color: 'var(--green-mid)', whiteSpace: 'nowrap', flexShrink: 0 }}>
-                Unsere Empfehlungen →
-              </Link>
+              {affiliate.link ? (
+                <a href={affiliate.link} target="_blank" rel="sponsored nofollow noopener"
+                  style={{ fontSize: '0.85rem', fontWeight: 700, color: 'var(--green-mid)', whiteSpace: 'nowrap', flexShrink: 0 }}>
+                  {affiliate.linkLabel ?? 'Zum Produkt'} → <span style={{ fontWeight: 400, fontSize: '0.75rem', color: 'var(--text-light)' }}>Anzeige</span>
+                </a>
+              ) : (
+                <Link href="/produkte" style={{ fontSize: '0.85rem', fontWeight: 700, color: 'var(--green-mid)', whiteSpace: 'nowrap', flexShrink: 0 }}>
+                  Unsere Empfehlungen →
+                </Link>
+              )}
             </div>
           )}
 

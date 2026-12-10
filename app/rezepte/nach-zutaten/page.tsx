@@ -220,6 +220,11 @@ const RECIPES: RecipeEntry[] = [
     kat: 'Backen', minuten: 45, naturalGf: false, beikost: false,
     keyIngredients: ['GF Mehlmischung', 'Eier', 'Honig', 'Butter', 'Kakao'],
   },
+  {
+    title: 'Lebkuchen auf Oblaten', slug: '/rezepte/lebkuchen-glutenfrei',
+    kat: 'Backen', minuten: 90, naturalGf: false, beikost: false,
+    keyIngredients: ['Mandeln', 'Haselnüsse', 'Eier', 'Orange', 'Zitrone', 'Schokolade'],
+  },
   // ── Brot & Hefeteig ──
   {
     title: 'Grundrezept Hefeteig (süß)', slug: '/rezepte/grundrezept-hefeteig-suess',

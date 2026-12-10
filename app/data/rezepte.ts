@@ -290,6 +290,15 @@ export const REZEPTE: Rezept[] = [
     published: '2026-07', beliebtheit: 8,
   },
   {
+    slug: 'lebkuchen-glutenfrei',
+    title: 'Lebkuchen auf Oblaten',
+    desc: 'Saftig nach Elisen-Art, ganz ohne Mehl – mit Kuvertüre oder Zuckerguss.',
+    time: '90 Min.', kat: 'backen', tags: ['saisonal', 'dessert'],
+    emoji: '🎄', image: '/images/lebkuchen-glutenfrei.jpg', naturalGf: false, beikost: false, kind: true,
+    vegetarisch: true, vegan: false, zuckerfrei: false, milchfrei: false, eierfrei: false,
+    published: '2026-12', beliebtheit: 8,
+  },
+  {
     slug: 'schokoladenkuchen-mandelmehl',
     title: 'Schokoladenkuchen (Mandelmehl)',
     desc: 'Der saftigste Schokokuchen – garantiert gelingend.',

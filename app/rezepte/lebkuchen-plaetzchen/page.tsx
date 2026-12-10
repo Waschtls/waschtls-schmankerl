@@ -70,6 +70,7 @@ export default function LebkuchenPlaetzchen() {
       affiliate={{ text: 'Schär Mix It! Universal ist das Mehl für dieses Rezept – enthält bereits Xanthan. Bei dm, Rewe und online erhältlich.' }}
       warenkundeLink={{ label: 'Welches Mehl wofür? Schär Mix It! & Co.', href: '/wissen/welches-mehl-wofuer' }}
       relatedRecipes={[
+        { title: 'Lebkuchen auf Oblaten', slug: 'lebkuchen-glutenfrei', emoji: '🎄', time: '90 Min.' },
         { title: 'Bananenbrot mit Nutella', slug: 'bananenbrot-nutella', emoji: '🍌', time: '60 Min.' },
         { title: 'Brownies', slug: 'brownies-schokolade', emoji: '🍫', time: '40 Min.' },
       ]}

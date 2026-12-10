@@ -17,6 +17,13 @@ export const NEUIGKEITEN: Neuigkeit[] = [
   {
     datum: 'Dezember 2026',
     typ: 'Rezept',
+    titel: 'Lebkuchen auf Oblaten',
+    desc: 'Saftig nach Elisen-Art, ganz ohne Mehl – mit glutenfreien Oblaten, Kuvertüre oder Zuckerguss.',
+    href: '/rezepte/lebkuchen-glutenfrei',
+  },
+  {
+    datum: 'Dezember 2026',
+    typ: 'Rezept',
     titel: 'Gemüse-Nuggets',
     desc: 'Aus Bohnen, Gemüse und Käse – im Ofen gebacken, roh einfrierbar.',
     href: '/rezepte/gemuese-nuggets',

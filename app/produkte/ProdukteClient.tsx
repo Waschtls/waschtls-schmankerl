@@ -100,6 +100,20 @@ const kategorien: Kategorie[] = [
     ],
   },
   {
+    title: 'Backzutaten',
+    emoji: '🎄',
+    produkte: [
+      {
+        name: 'Hammermühle Backoblaten glutenfrei (50 mm)',
+        desc: 'Normale Oblaten sind aus Weizen – diese hier aus Kartoffel- und Maisstärke, DZG-zertifiziert. Wir backen unsere Lebkuchen darauf, man schmeckt keinen Unterschied.',
+        bezugsquellen: 'Rewe, Reformhaus, Shop Apotheke – vor Weihnachten früh kaufen, sie sind oft schnell weg.',
+        link: `https://www.amazon.de/s?k=hammerm%C3%BChle+backoblaten+glutenfrei&tag=${TAG}`,
+        internerLink: '/rezepte/lebkuchen-glutenfrei',
+        internerLinkLabel: 'Zum Lebkuchen-Rezept',
+      },
+    ],
+  },
+  {
     title: 'Küche & Zubehör',
     emoji: '🍳',
     produkte: [
