@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: "%s | Waschtls Schmankerl",
   },
   description:
-    'Glutenfreie Rezepte und ehrliche Tipps von einer Augsburger Familie mit Zöliakie. Bayerisch bodenständig – vom Schnitzel bis zur Kässpatzen, alles ohne Gluten.',
+    'Glutenfreie Rezepte und ehrliche Tipps von einer Augsburger Familie mit Zöliakie. Bayerisch bodenständig – vom Schnitzel bis zu den Kässpatzen, alles ohne Gluten.',
   keywords: [
     'glutenfrei', 'Zöliakie', 'Kinder', 'Rezepte', 'Augsburg', 'bayerisch',
     'glutenfreie Ernährung', 'Zöliakie Kinder', 'glutenfreie Rezepte Familie',

@@ -1,125 +1,56 @@
 import { MetadataRoute } from 'next';
+import fs from 'node:fs';
+import path from 'node:path';
+
+// ── Sitemap ───────────────────────────────────────────────────────────────────
+// Wird beim Build automatisch aus allen Seiten unter app/ erzeugt.
+// Neue Seite oder neues Rezept anlegen reicht – hier muss nichts eingetragen werden.
 
 const BASE = 'https://www.waschtls-schmankerl.de';
 
+// Seiten, die nicht in die Sitemap sollen
+const AUSGESCHLOSSEN = new Set(['impressum', 'datenschutz']);
+
+type Eintrag = MetadataRoute.Sitemap[number];
+
+function findeSeiten(dir: string, prefix = ''): string[] {
+  const routen: string[] = [];
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (!e.isDirectory()) continue;
+    const name = e.name;
+    // Interne Ordner, dynamische Segmente, private Ordner und Route-Groups überspringen
+    if (['components', 'data', 'api'].includes(name)) continue;
+    if (/^[_\[(@.#]/.test(name)) continue;
+    const route = `${prefix}/${name}`;
+    if (AUSGESCHLOSSEN.has(route.slice(1))) continue;
+    const voll = path.join(dir, name);
+    if (fs.existsSync(path.join(voll, 'page.tsx'))) routen.push(route);
+    routen.push(...findeSeiten(voll, route));
+  }
+  return routen;
+}
+
+function einstufen(route: string): Pick<Eintrag, 'changeFrequency' | 'priority'> {
+  if (route === '/rezepte') return { changeFrequency: 'weekly', priority: 0.9 };
+  if (route === '/wissen') return { changeFrequency: 'monthly', priority: 0.8 };
+  if (route === '/rezepte/alle') return { changeFrequency: 'weekly', priority: 0.8 };
+  if (route.startsWith('/rezepte/')) return { changeFrequency: 'monthly', priority: 0.8 };
+  if (route.startsWith('/wissen/')) return { changeFrequency: 'monthly', priority: 0.7 };
+  if (route === '/aktuelles') return { changeFrequency: 'weekly', priority: 0.6 };
+  if (route === '/kontakt') return { changeFrequency: 'yearly', priority: 0.4 };
+  return { changeFrequency: 'monthly', priority: 0.6 };
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-
-  const rezepte = [
-    'apfel-zimt-baked-oats',
-    'apfel-zimt-porridge',
-    'pfannkuchen-klassisch',
-    'pfannkuchen-reismehl',
-    'french-toast',
-    'waffeln-klassisch',
-    'dicke-pfannkuchen',
-    'granola',
-    'nudeln-mit-tomatensauce',
-    'kuerbisrisotto',
-    'rindergulasch',
-    'spaghetti-bolognese',
-    'fleischkuechle',
-    'chicken-nuggets-selbstgemacht',
-    'gemuese-nuggets',
-    'reiberdatschi-kartoffelpuffer',
-    'schnitzel-kartoffelbrei',
-    'kaesspatzen',
-    'veganes-chili',
-    'quark-gemuese-fladen',
-    'flammkuchen-ofenpfannkuchen',
-    'pizza-glutenfrei',
-    'bananenmuffins',
-    'energiebaellchen',
-    'frozen-banana-bites',
-    'milchreis-kokos',
-    'schokoladenkuchen-mandelmehl',
-    'brownies-schokolade',
-    'zwetschgendatschi',
-    'grundrezept-hefeteig-suess',
-    'semmelknoedel',
-    'laugenbrezeln-glutenfrei',
-    'hotdog-broetchen',
-    'hamburger-broetchen',
-    'italienische-focaccia',
-    'bananenbrot-nutella',
-    'lebkuchen-plaetzchen',
-    'protein-bagel',
-    'avocado-schoko-creme',
-    'apfelspalten',
-    'apfelringe',
-    'apfelringe-frischkaese',
-    'apfelspalten-himbeer-dip',
-    'apfelkuechle',
-    'bananenwaffeln-datteln',
-    'blechpizza-glutenfrei',
-    'kokos-schoko-mousse',
-    'lachskuechler',
-    'kleinkind',
-  ];
-
-  const wissen = [
-    'erstdiagnose',
-    'gluten-versteckte-quellen',
-    'schule-kita',
-    'kreuzkontamination',
-    'kindern-erklaeren',
-    'was-ist-zoeliakiie',
-    'diagnose-kinder',
-    'welches-mehl-wofuer',
-    'xanthan-flohsamenschalen',
-    'laktoseintoleranz-kinder',
-    'glutenfreie-lebensmittel',
-    'naehrstoffe',
-    'ernaehrung-grundlagen',
-    'geburtstage',
-    'reisen',
-    'produkte-einkauf',
-    'zaehne-zoeliakiie',
-    'ncgs-glutenunvertraeglichkeit',
-    'zoeliakie-genetik',
-    'grad-der-behinderung-zoeliakiie',
-    'neue-therapien-2026',
-    'vorlagen',
-    'schule-kita/pausenbrot-snacks',
-    'schule-kita/vorlagen',
-    'schule-kita/klassenfahrt',
-  ];
+  const routen = findeSeiten(path.join(process.cwd(), 'app')).sort();
 
   return [
-    // Startseite
     { url: BASE, lastModified: now, changeFrequency: 'weekly', priority: 1.0 },
-
-    // Hauptseiten
-    { url: `${BASE}/rezepte`,        lastModified: now, changeFrequency: 'weekly',  priority: 0.9 },
-    { url: `${BASE}/wissen`,         lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${BASE}/vorratskiste`,   lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${BASE}/wochenplan`,     lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${BASE}/unterwegs`,      lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${BASE}/aktuelles`,      lastModified: now, changeFrequency: 'weekly',  priority: 0.6 },
-    { url: `${BASE}/ueber-uns`,      lastModified: now, changeFrequency: 'monthly', priority: 0.5 },
-    { url: `${BASE}/kontakt`,        lastModified: now, changeFrequency: 'yearly',  priority: 0.4 },
-    { url: `${BASE}/produkte`,       lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
-    { url: `${BASE}/faq`,            lastModified: now, changeFrequency: 'monthly', priority: 0.5 },
-
-    // Rezept-Unterseiten
-    { url: `${BASE}/rezepte/alle`,             lastModified: now, changeFrequency: 'weekly',  priority: 0.8 },
-    { url: `${BASE}/rezepte/nach-zutaten`,     lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${BASE}/rezepte/feste-geburtstage`,lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
-
-    // Einzelne Rezepte
-    ...rezepte.map(slug => ({
-      url: `${BASE}/rezepte/${slug}`,
+    ...routen.map((route) => ({
+      url: `${BASE}${route}`,
       lastModified: now,
-      changeFrequency: 'monthly' as const,
-      priority: 0.8,
-    })),
-
-    // Wissen-Artikel
-    ...wissen.map(slug => ({
-      url: `${BASE}/wissen/${slug}`,
-      lastModified: now,
-      changeFrequency: 'monthly' as const,
-      priority: 0.7,
+      ...einstufen(route),
     })),
   ];
 }

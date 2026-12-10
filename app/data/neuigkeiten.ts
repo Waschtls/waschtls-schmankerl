@@ -40,7 +40,7 @@ export const NEUIGKEITEN: Neuigkeit[] = [
     typ: 'Wissen',
     titel: 'GdB bei Zöliakie – lohnt sich der Antrag?',
     desc: 'Was GdB 20 wirklich bringt (384€ Pauschbetrag), was nicht – und wie der Antrag beim ZBFS Bayern bei uns lief.',
-    href: '/wissen/grad-der-behinderung-zoeliakiie',
+    href: '/wissen/grad-der-behinderung-zoeliakie',
   },
   {
     datum: 'September 2026',
@@ -117,6 +117,6 @@ export const NEUIGKEITEN: Neuigkeit[] = [
     typ: 'Wissen',
     titel: 'Zähne & Zahnschmelz bei Zöliakie',
     desc: '40–50 % der Kinder mit Zöliakie haben Zahnschmelzdefekte. Was der Zahnarzt wissen muss.',
-    href: '/wissen/zaehne-zoeliakiie',
+    href: '/wissen/zaehne-zoeliakie',
   },
 ];

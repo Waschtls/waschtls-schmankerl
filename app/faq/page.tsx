@@ -12,7 +12,7 @@ const fragen = [
     frage: 'Was ist Zöliakie genau?',
     antwort:
       'Zöliakie ist eine Autoimmunerkrankung des Dünndarms. Wenn betroffene Personen Gluten essen – das Klebereiweiß in Weizen, Dinkel, Roggen und Gerste – greift das Immunsystem die Dünndarmschleimhaut an. Das beschädigt die Darmzotten, die für die Nährstoffaufnahme zuständig sind. Die einzige Behandlung ist eine lebenslang strikt glutenfreie Ernährung.',
-    link: { text: 'Mehr zu Zöliakie', href: '/wissen/was-ist-zoeliakiie' },
+    link: { text: 'Mehr zu Zöliakie', href: '/wissen/was-ist-zoeliakie' },
   },
   {
     frage: 'Mein Kind wurde gerade diagnostiziert – was jetzt?',

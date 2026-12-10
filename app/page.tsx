@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { NEUIGKEITEN } from '@/app/data/neuigkeiten';
 
 export const metadata: Metadata = {
-  title: "Waschtl's Schmankerl – Glutenfreie Rezepte aus Augsburg",
+  title: "Waschtls Schmankerl – Glutenfreie Rezepte aus Augsburg",
   description:
     'Glutenfreie Rezepte und ehrliche Alltagstipps von einer Augsburger Familie mit Zöliakie. Echter Alltag, echte Küche – bayerisch, bodenständig, ohne Gluten.',
 };

@@ -249,7 +249,7 @@ export default function NcgsPage() {
           </div>
 
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-            <Link href="/wissen/was-ist-zoeliakiie" className="btn btn-outline">← Was ist Zöliakie?</Link>
+            <Link href="/wissen/was-ist-zoeliakie" className="btn btn-outline">← Was ist Zöliakie?</Link>
             <Link href="/wissen/diagnose-kinder" className="btn btn-outline">Diagnose bei Kindern →</Link>
           </div>
 

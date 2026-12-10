@@ -188,7 +188,7 @@ export default function NeueTherapien2026Page() {
             <Link href="/wissen/zoeliakie-genetik" className="btn btn-outline" style={{ fontSize: '0.9rem' }}>
               ← Zöliakie & Genetik
             </Link>
-            <Link href="/wissen/was-ist-zoeliakiie" className="btn btn-primary" style={{ fontSize: '0.9rem' }}>
+            <Link href="/wissen/was-ist-zoeliakie" className="btn btn-primary" style={{ fontSize: '0.9rem' }}>
               Was ist Zöliakie? →
             </Link>
           </div>
