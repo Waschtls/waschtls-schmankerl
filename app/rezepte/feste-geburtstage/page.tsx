@@ -34,13 +34,6 @@ const PARTY_REZEPTE: PartyRezept[] = [
     tipp: 'Backen am Vortag möglich – werden sogar besser wenn sie eine Nacht stehen.',
   },
   {
-    slug: 'pfannkuchen-reismehl',
-    title: 'Pfannkuchen-Buffet',
-    emoji: '🥞',
-    desc: 'Pfannkuchen aus Reismehl als Mini-Variante – mit verschiedenen Toppings macht das Spaß für alle Kinder.',
-    tipp: 'Toppings in kleinen Schüsselchen aufstellen: Nutella, Erdbeeren, Bananenscheiben, Ahornsirup.',
-  },
-  {
     slug: 'pizza-glutenfrei',
     title: 'Mini-Pizzen',
     emoji: '🍕',

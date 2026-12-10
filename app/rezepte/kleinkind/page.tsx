@@ -20,8 +20,6 @@ type KleinrezeptEntry = {
 
 const SNACKS: KleinrezeptEntry[] = [
   { slug: 'avocado-schoko-creme', title: 'Avocado-Schoko-Creme', emoji: '🥑', desc: 'Avocado + Banane + Kakao = cremige Schoko-Creme ohne Zucker. In 5 Minuten fertig.', time: '5 Min.', tipp: 'Überreife Bananen nehmen – die sind süßer und machen die Creme besonders cremig.', naturalGf: true },
-  { slug: 'apfelringe-frischkaese', title: 'Apfelringe mit Frischkäse', emoji: '🍎', desc: 'Apfel in Ringe, Frischkäse drauf, Blaubeeren als Topping. Der Brotdosen-Snack für zwischendurch.', time: '5 Min.', tipp: 'Mit Zitronensaft beträufeln – dann bleiben die Ringe auch in der Brotdose schön weiß.', naturalGf: true },
-  { slug: 'apfelspalten-himbeer-dip', title: 'Apfelspalten mit Himbeer-Dip', emoji: '🍓', desc: 'Apfelspalten als Pommes, Himbeer-Dip als Ketchup – das Konzept zieht bei Kleinkindern immer.', time: '5 Min.', tipp: 'TK-Himbeeren immer im Tiefkühler haben – der Dip ist in 2 Minuten fertig.', naturalGf: true },
   { slug: 'energiebaellchen', title: 'Energiebällchen', emoji: '🟤', desc: 'Kein Backen, kein Zucker, nur GF-Haferflocken und Nussmus. Hält eine Woche im Kühlschrank.', time: '15 Min.', tipp: 'Kinder können beim Rollen mitmachen – dann essen sie sie noch lieber.' },
   { slug: 'frozen-banana-bites', title: 'Frozen Banana Bites', emoji: '🍌', desc: 'Gefrorene Bananenstücke in Schokolade – das gesündeste Eis das es gibt.', time: '15 Min. + Einfrieren', tipp: 'Im Sommer ein Muss – immer ein paar im Tiefkühler haben.', naturalGf: true },
 ];
