@@ -162,6 +162,15 @@ export const REZEPTE: Rezept[] = [
     published: '2026-12', beliebtheit: 7,
   },
   {
+    slug: 'zucchini-pizzaboote',
+    title: 'Zucchini-Pizzaboote',
+    desc: 'Ausgehöhlte Zucchini mit Tomatensauce und Käse, als Pizzaboot oder mit Reis gefüllt – ganz ohne Teig.',
+    time: '35 Min.', kat: 'abendessen', tags: ['snacks'],
+    emoji: '🥒', image: '/images/zucchini-pizzaboote.jpg', naturalGf: true, beikost: false, kind: true,
+    vegetarisch: false, vegan: false, zuckerfrei: true, milchfrei: false, eierfrei: true,
+    published: '2026-12', beliebtheit: 7,
+  },
+  {
     slug: 'reiberdatschi-kartoffelpuffer',
     title: 'Reiberdatschi',
     desc: 'Bayerische Kartoffelpuffer – von Natur aus GF, knusprig, mit Apfelmus.',

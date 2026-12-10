@@ -132,6 +132,11 @@ const RECIPES: RecipeEntry[] = [
     keyIngredients: ['Weiße Bohnen', 'Karotte', 'Zucchini', 'Süßkartoffel', 'GF Panko'],
   },
   {
+    title: 'Zucchini-Pizzaboote', slug: '/rezepte/zucchini-pizzaboote',
+    kat: 'Abendessen', minuten: 35, naturalGf: true, beikost: false,
+    keyIngredients: ['Zucchini', 'Mozzarella', 'Tomaten', 'Reis', 'Thunfisch', 'Champignons'],
+  },
+  {
     title: 'Reiberdatschi', slug: '/rezepte/reiberdatschi-kartoffelpuffer',
     kat: 'Mittagessen', minuten: 30, naturalGf: true, beikost: false,
     keyIngredients: ['Kartoffeln', 'Eier', 'Zwiebel'],
