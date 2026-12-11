@@ -237,15 +237,7 @@ const themen: Thema[] = [
     href: '/wissen/zoeliakie-politik-kosten',
     tag: 'Aktuell',
     published: '2026-12', beliebtheit: 7,
-  },  {
-    icon: '🍔',
-    title: 'Die Reise vom Burger-Bissen',
-    desc: 'Interaktives 3D-Modell für Kinder: Derselbe Burger dreimal durch den Bauch – mit Zöliakie, mit glutenfreiem Brötchen, ohne Zöliakie.',
-    href: '/wissen/burger-reise',
-    tag: 'Kinder',
-    published: '2026-12', beliebtheit: 9,
-  },
-];
+  },];
 
 type WissenSort = 'standard' | 'az' | 'za' | 'neu' | 'alt' | 'beliebt-desc' | 'beliebt-asc';
 

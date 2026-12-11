@@ -17,13 +17,6 @@ export const NEUIGKEITEN: Neuigkeit[] = [
   {
     datum: 'Dezember 2026',
     typ: 'Wissen',
-    titel: 'Die Reise vom Burger-Bissen',
-    desc: 'Interaktiv für Kinder: Was im Bauch passiert – mit und ohne Zöliakie. Burger essen geht, es kommt aufs Brötchen an.',
-    href: '/wissen/burger-reise',
-  },
-  {
-    datum: 'Dezember 2026',
-    typ: 'Wissen',
     titel: 'Zöliakie-Medikamente: Stand Dezember 2026',
     desc: 'Zwei positive Phase-2-Studien, das Aus für die Enzym-Pille – ehrlich eingeordnet.',
     href: '/wissen/zoeliakie-medikamente-stand-dezember-2026',
