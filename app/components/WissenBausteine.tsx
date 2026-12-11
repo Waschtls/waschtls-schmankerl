@@ -41,13 +41,14 @@ export function WissenHero({
   );
 }
 
-export type Evidenz = 'studie' | 'offiziell' | 'firma' | 'vorlaeufig';
+export type Evidenz = 'studie' | 'offiziell' | 'firma' | 'vorlaeufig' | 'nachschlagewerk';
 
 const EVIDENZ: Record<Evidenz, { label: string; bg: string; color: string }> = {
   studie:     { label: 'Peer-reviewte Studie', bg: 'var(--mint)', color: 'var(--green-deep)' },
   offiziell:  { label: 'Fachgesellschaft / Behörde', bg: 'rgba(149,213,178,0.35)', color: 'var(--green-deep)' },
   firma:      { label: 'Firmenangabe, noch nicht begutachtet', bg: 'rgba(233,196,106,0.35)', color: 'var(--green-deep)' },
   vorlaeufig: { label: 'Vorläufig', bg: 'rgba(231,111,81,0.15)', color: 'var(--terracotta)' },
+  nachschlagewerk: { label: 'Medizinisches Nachschlagewerk', bg: 'rgba(149,213,178,0.25)', color: 'var(--green-deep)' },
 };
 
 export function EvidenzLabel({ typ }: { typ: Evidenz }) {

@@ -1,8 +1,17 @@
 import type { Metadata } from 'next';
+import localFont from 'next/font/local';
 import './globals.css';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import CookieBanner from './components/CookieBanner';
+
+// Schrift lokal ausliefern (Datenschutz: keine Anfragen an Google-Server, vgl. LG München I, 20.01.2022)
+const inter = localFont({
+  // Latin-Teilmenge enthält ä, ö, ü und ß
+  src: [{ path: './fonts/inter-latin-wght-normal.woff2', weight: '100 900', style: 'normal' }],
+  variable: '--font-inter',
+  display: 'swap',
+});
 
 const BASE_URL = 'https://www.waschtls-schmankerl.de';
 
@@ -53,7 +62,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="de">
+    <html lang="de" className={inter.variable}>
       <body>
         <a href="#main-content" className="skip-link">Zum Inhalt springen</a>
         <Header />
