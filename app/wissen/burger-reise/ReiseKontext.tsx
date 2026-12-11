@@ -25,7 +25,7 @@ export function ReiseKontext({ children }: { children: ReactNode }) {
 
 export const useModus = () => useContext(Kontext);
 
-// Inhalte, die nur Eltern sehen (z. B. Langzeitfolgen). Im HTML stehen sie trotzdem – für Suchmaschinen und Screenreader in der Eltern-Ansicht.
+// Inhalte, die nur Eltern sehen (z. B. Hintergrund für Eltern). Im HTML stehen sie trotzdem – für Suchmaschinen und Screenreader in der Eltern-Ansicht.
 export function NurEltern({ children }: { children: ReactNode }) {
   const { modus } = useModus();
   return <div hidden={modus === 'kinder'}>{children}</div>;

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/wissen/burger-reise' },
 };
 
-const QUELLEN_LISTE = [QUELLEN.shan, QUELLEN.goel, QUELLEN.catassi, QUELLEN.helander, QUELLEN.eu, QUELLEN.msd, QUELLEN.lebwohl2021, QUELLEN.lebwohl2013, QUELLEN.usta];
+const QUELLEN_LISTE = [QUELLEN.shan, QUELLEN.goel, QUELLEN.catassi, QUELLEN.helander, QUELLEN.eu, QUELLEN.msd];
 
 export default function BurgerReiseSeite() {
   return (
@@ -32,17 +32,11 @@ export default function BurgerReiseSeite() {
         </div>
       </section>
 
-      {/* ── Langzeitfolgen: nur in der Eltern-Ansicht ── */}
+      {/* ── Hintergrund zu Ausrutschern: nur in der Eltern-Ansicht ── */}
       <NurEltern>
         <section className="section br-wrap" style={{ background: 'var(--cream-dark)' }} aria-labelledby="langzeit">
           <div className="container" style={{ maxWidth: '1080px' }}>
-            <h2 id="langzeit" style={{ marginBottom: '.6rem' }}>Für Eltern: Langzeitfolgen in Zahlen</h2>
-            <p style={{ color: 'var(--text-mid)', lineHeight: 1.85, maxWidth: '760px' }}>
-              Die folgenden Zahlen betreffen Menschen mit Zöliakie, deren Darm über lange Zeit geschädigt ist – meist, weil die
-              Krankheit noch nicht erkannt wurde. Wir nennen absolute Zahlen, damit sie sich einordnen lassen, und zu jeder Zahl,
-              was die glutenfreie Ernährung bewirkt.
-            </p>
-
+            <h2 id="langzeit" style={{ marginBottom: '.6rem' }}>Für Eltern: Wenn doch mal Gluten dabei war</h2>
             <div className="br-zahl" style={{ marginTop: '1.25rem' }}>
               <div className="gross">Ein Ausrutscher ist kein Drama</div>
               <p>
@@ -54,30 +48,6 @@ export default function BurgerReiseSeite() {
               <div className="br-quelle"><EvidenzLabel typ="studie" /><a href={QUELLEN.goel.href} target="_blank" rel="noopener noreferrer">Goel et al. 2019</a> · <a href={QUELLEN.catassi.href} target="_blank" rel="noopener noreferrer">Catassi et al. 2007</a></div>
             </div>
 
-            <div className="br-zahlen">
-              <div className="br-zahl">
-                <div className="gross">6,5 statt 5,7 <small>von 1.000 pro Jahr</small></div>
-                <p>So viele Menschen mit Zöliakie erkrankten in einer schwedischen Studie mit 47.241 Betroffenen pro Jahr an Krebs, verglichen mit 5,7 ohne Zöliakie. Das entspricht etwa einem zusätzlichen Fall auf 125 Betroffene über zehn Jahre.</p>
-                <p className="gegen">Bei Diagnose im Kindesalter war das Risiko nicht erhöht (0,8 wie 0,8 von 1.000 pro Jahr). Ab einem Jahr nach der Diagnose – also unter Behandlung – war es insgesamt nicht mehr erhöht.</p>
-                <div className="br-quelle"><EvidenzLabel typ="studie" /><a href={QUELLEN.lebwohl2021.href} target="_blank" rel="noopener noreferrer">Lebwohl et al. 2021</a></div>
-              </div>
-              <div className="br-zahl">
-                <div className="gross">1,0 statt 0,24 <small>von 1.000 pro Jahr</small></div>
-                <p>So häufig traten Lymphome bei Menschen auf, deren Darmschleimhaut bei einer Kontrolle weiter geschädigt war – verglichen mit 0,24 in der Allgemeinbevölkerung. Untersucht wurden überwiegend Erwachsene.</p>
-                <p className="gegen">War die Schleimhaut abgeheilt, lag das Risiko bei 0,3 von 1.000 pro Jahr – nahe an der Allgemeinbevölkerung.</p>
-                <div className="br-quelle"><EvidenzLabel typ="studie" /><a href={QUELLEN.lebwohl2013.href} target="_blank" rel="noopener noreferrer">Lebwohl et al. 2013</a></div>
-              </div>
-              <div className="br-zahl">
-                <div className="gross">Knapp 8 von 10 <small>Kindern</small></div>
-                <p>hatten in einer kleinen Studie mit 63 Kindern bei der ersten Messung eine verminderte Knochendichte.</p>
-                <p className="gegen">Unter glutenfreier Ernährung stieg sie an. Normal war sie später bei 63 % der Kinder, die die Diät konsequent einhielten, und bei 40 % der übrigen – ein Unterschied, der in dieser kleinen Studie statistisch nicht gesichert war.</p>
-                <div className="br-quelle"><EvidenzLabel typ="studie" /><a href={QUELLEN.usta.href} target="_blank" rel="noopener noreferrer">Usta & Urganci 2014</a></div>
-              </div>
-            </div>
-            <p style={{ fontSize: '.85rem', color: 'var(--text-light)', lineHeight: 1.7, maxWidth: '760px' }}>
-              Die Zahlen zu Krebs und Lymphomen stammen aus schwedischen Registerstudien mit überwiegend Erwachsenen; für Kinder gibt es weniger Daten.
-              Die wichtigste Botschaft bleibt dieselbe: Eine konsequent glutenfreie Ernährung senkt diese Risiken wieder.
-            </p>
           </div>
         </section>
       </NurEltern>

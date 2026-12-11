@@ -30,9 +30,6 @@ export const QUELLEN = {
   helander: { label: 'Helander & Fändriks, Scand J Gastroenterol 2014 – Oberfläche des Darms', href: 'https://pubmed.ncbi.nlm.nih.gov/24694282/', evidenz: 'studie' },
   eu: { label: 'Durchführungsverordnung (EU) Nr. 828/2014 – Angabe „glutenfrei“', href: 'https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32014R0828', evidenz: 'offiziell' },
   msd: { label: 'MSD Manual (Ausgabe für Patienten) – Zöliakie', href: 'https://www.msdmanuals.com/de/heim/verdauungsstörungen/malabsorption/zöliakie', evidenz: 'nachschlagewerk' },
-  lebwohl2021: { label: 'Lebwohl et al., Clin Gastroenterol Hepatol 2021 – Krebsrisiko bei 47.241 Menschen mit Zöliakie', href: 'https://celiac.org/wp-content/uploads/2021/12/PIIS15423565210057231.pdf', evidenz: 'studie' },
-  lebwohl2013: { label: 'Lebwohl et al., Ann Intern Med 2013 – Schleimhautheilung und Lymphomrisiko', href: 'https://www.cuimc.columbia.edu/news/celiac-disease-patients-ongoing-intestine-damage-lymphoma-risk', evidenz: 'studie' },
-  usta: { label: 'Usta & Urganci 2014 – Knochendichte bei Kindern unter glutenfreier Ernährung', href: 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4339568/', evidenz: 'studie' },
 } satisfies Record<string, Quelle>;
 
 const W = 'zoeliakie-weizen', GF = 'zoeliakie-glutenfrei', G = 'gesund-weizen';
@@ -55,7 +52,7 @@ export const SCHRITTE: Record<Szenario, Schritt[]> = {
     { t: 'Die Zotten werden platt', k: 'Wenn immer wieder Gluten kommt, kämpft die Körperpolizei so lange, dass die Zotten kaputtgehen und platt werden.', h: 'Platte Zotten', warn: true,
       eltern: 'Messbare Zottenschäden entstehen durch regelmäßiges Gluten, nicht durch einen einzelnen Ausrutscher: In einer kontrollierten Studie schrumpften die Zotten bei täglich 50 mg Gluten über drei Monate deutlich, bei täglich 10 mg im Mittel nicht. Ein einmaliger Fehler ist also kein Grund zur Panik – dauerhafte Spuren im Alltag aber schon.', quelle: QUELLEN.catassi },
     { t: 'Wenn das lange so geht', k: 'Mit platten Zotten rauscht das Gute aus dem Essen einfach vorbei. Dann fehlt dem Körper Kraft zum Wachsen, Lernen und Toben.', h: 'Das Gute rauscht vorbei', warn: true,
-      eltern: 'Was eine dauerhaft geschädigte Schleimhaut langfristig bedeuten kann – mit konkreten Zahlen und dem, was die glutenfreie Ernährung dagegen ausrichtet – steht unten im Abschnitt „Für Eltern: Langzeitfolgen in Zahlen“.' },
+      eltern: 'Bleibt die Schleimhaut lange geschädigt, nimmt der Körper Nährstoffe wie Eisen, Kalzium und Vitamine schlechter auf. Mit konsequent glutenfreier Ernährung kann sich der Darm erholen.' },
     { t: 'Was man dann merkt', k: 'Wenn der Darm lange krank ist, spürt man das: Oft tut der Bauch weh, er ist dick und gebläht. Man ist müde und schlapp, weil dem Körper die Kraft aus dem Essen fehlt.', h: 'Bauchweh', h2: 'Müde und schlapp', warn: true,
       eltern: 'Typisch bei Kindern sind Bauchschmerzen und schmerzhafte Blähungen, ein geblähter Bauch, auffälliger Stuhl sowie Müdigkeit, Schwäche und Blässe – oft durch Eisenmangel. Viele Kinder wachsen nicht normal, manche haben aber nur leichte Beschwerden. Bei Verdacht deshalb einen Bluttest machen lassen, solange noch Gluten gegessen wird.', quelle: QUELLEN.msd },
   ],
@@ -75,7 +72,7 @@ export const SCHRITTE: Record<Szenario, Schritt[]> = {
     { t: 'Die Zotten bleiben fit', k: 'Die Zotten bleiben lang und holen sich weiter alles Gute aus dem Essen.', h: 'Lange Zotten',
       eltern: 'Unter konsequent glutenfreier Ernährung kann die geschädigte Schleimhaut abheilen, und die Zotten wachsen wieder nach.' },
     { t: 'Auch nach vielen Jahren', k: 'Mit glutenfreiem Essen bleiben die Zotten gesund – auch mit Zöliakie, auch nach vielen Jahren.', h: 'Das Gute wird geschnappt',
-      eltern: 'Die glutenfreie Ernährung senkt auch die Risiken für Langzeitfolgen wieder. Zahlen dazu stehen unten im Abschnitt „Für Eltern: Langzeitfolgen in Zahlen“.' },
+      eltern: 'Mit konsequent glutenfreier Ernährung kann sich die Schleimhaut erholen, und die Zotten nehmen Nährstoffe wieder gut auf.' },
     { t: 'Burger essen geht!', k: 'Mit glutenfreiem Brötchen bleibt der Bauch ruhig und die Kraft-Batterie voll. Burger essen geht – es kommt nur aufs Brötchen an.', h: 'Volle Kraft',
       eltern: 'Wichtig ist neben dem Brötchen auch alles andere auf dem Teller: Saucen, Panaden und Gewürzmischungen können Gluten enthalten, und beim Grillen oder Toasten sollte nichts Weizenhaltiges dieselbe Fläche berühren.' },
   ],
