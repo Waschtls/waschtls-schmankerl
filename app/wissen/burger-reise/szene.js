@@ -84,6 +84,26 @@ export function starteSzene(container, optionen = {}) {
   const hals = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 0.9), flach(HAUT)); hals.position.set(0, 5.45, ZK - 0.01); koerperWelt.add(hals);
   [-1, 1].forEach(sx => { const ohr = new THREE.Mesh(new THREE.CircleGeometry(0.3, 32), flach(HAUT_DUNKEL)); ohr.scale.y = 1.3; ohr.position.set(sx * 1.38, 6.75, ZK - 0.005); koerperWelt.add(ohr); });
   const kopf = new THREE.Mesh(new THREE.CircleGeometry(1.45, 64), flach(HAUT)); kopf.scale.y = 1.06; kopf.position.set(0, 6.8, ZK); koerperWelt.add(kopf);
+  // Arme und Beine – im letzten Schritt bewegt sich die Figur (hüpfen oder liegen)
+  function glied(laenge, radius, farbe) {
+    const g = new THREE.Group(), m = new THREE.Mesh(new THREE.CapsuleGeometry(radius, laenge, 4, 16), flach(farbe));
+    m.position.y = -laenge / 2; g.add(m); return g;
+  }
+  const arme = [-1, 1].map(sx => {
+    const ober = glied(1.7, 0.32, HAUT); ober.position.set(sx * 2.55, 4.3, ZK - 0.02);
+    const aermel = glied(0.55, 0.42, '#DCEEE3'); aermel.position.y = 0.15; ober.add(aermel);
+    const unter = glied(1.55, 0.29, HAUT); unter.position.y = -1.7; ober.add(unter);
+    const hand = new THREE.Mesh(new THREE.CircleGeometry(0.36, 24), flach(HAUT_DUNKEL)); hand.position.set(0, -1.7, 0.01); unter.add(hand);
+    koerperWelt.add(ober); return { sx, ober, unter };
+  });
+  const beine = [-1, 1].map(sx => {
+    const bein = glied(3.0, 0.6, '#5B7FA6'); bein.position.set(sx * 1.2, -4.1, ZK - 0.03);
+    const schuh = new THREE.Mesh(new THREE.CircleGeometry(0.55, 24), flach('#2F3A35')); schuh.scale.x = 1.35; schuh.position.set(sx * 0.22, -3.55, 0.01); bein.add(schuh);
+    koerperWelt.add(bein); return { sx, bein };
+  });
+  function setzeArme(winkel, beuge, z) {
+    arme.forEach(a => { a.ober.rotation.z = a.sx * winkel; a.unter.rotation.z = a.sx * beuge; a.ober.position.z = z; });
+  }
   // Haare als flache Form mit Pony
   const haar = new THREE.Shape(), RH = 1.52;
   haar.moveTo(Math.cos(Math.PI * 1.08) * RH, 6.8 + Math.sin(Math.PI * 1.08) * RH * 1.06);
@@ -142,7 +162,14 @@ export function starteSzene(container, optionen = {}) {
     }, 1.7, 0.81);
   }
   const batterieLeer = batterie(1, '#E76F51'), batterieVoll = batterie(4, '#52B788');
-  [batterieLeer, batterieVoll].forEach(b => { b.position.set(-2.4, 7.6, 0); folgen.add(b); });
+  const folgenWelt = new THREE.Group(); folgenWelt.visible = false; scene.add(folgenWelt);
+  [batterieLeer, batterieVoll].forEach(b => folgenWelt.add(b));
+  const matte = new THREE.Group(); folgenWelt.add(matte);
+  { const f = new THREE.Shape(); const x0 = -9.6, x1 = 9.2, y0 = -3.55, y1 = -3.0, r = 0.27;
+    f.moveTo(x0 + r, y0); f.lineTo(x1 - r, y0); f.quadraticCurveTo(x1, y0, x1, y0 + r); f.lineTo(x1, y1 - r); f.quadraticCurveTo(x1, y1, x1 - r, y1);
+    f.lineTo(x0 + r, y1); f.quadraticCurveTo(x0, y1, x0, y1 - r); f.lineTo(x0, y0 + r); f.quadraticCurveTo(x0, y0, x0 + r, y0);
+    const m = new THREE.Mesh(new THREE.ShapeGeometry(f, 8), flach('#B9D7C6')); m.position.z = ZK - 0.2; matte.add(m);
+    const kissen = new THREE.Mesh(new THREE.CircleGeometry(1, 32), flach('#FFFFFF')); kissen.scale.set(1.5, 0.55, 1); kissen.position.set(-7.3, -2.55, ZK - 0.15); matte.add(kissen); }
 
   // Organe: matt mit Kontur
   function rohr(kurve, radius, farbe, seg = 200) {
@@ -330,6 +357,7 @@ export function starteSzene(container, optionen = {}) {
     else if (blendeRichtung === -1) { blende -= dt * 2.0; if (blende <= 0) { blende = 0; blendeRichtung = 0; } }
     if (!zoom) $('blende').style.opacity = blende.toFixed(3);
     koerperWelt.visible = welt === 'koerper'; tunnelWelt.visible = welt === 'tunnel'; darmWelt.visible = welt === 'darm';
+    if (welt !== 'koerper') folgenWelt.visible = false;
 
     let zielPos, zielBlick;
     if (zoom) {
@@ -349,7 +377,12 @@ export function starteSzene(container, optionen = {}) {
         kamPos.copy(v3(0.05, 2.2, 0.35)).lerp(darmKam.pos, k); kamZiel.copy(v3(0, 0.6, 0)).lerp(darmKam.ziel, k);
       }
       zielPos = kamPos.clone(); zielBlick = kamZiel.clone();
-    } else if (welt === 'koerper') { const k = KAMERA_KOERPER[schritt === 8 ? 4 : Math.min(schritt, 3)]; zielBlick = k.ziel.clone(); zielPos = k.ziel.clone().add(k.off.clone().multiplyScalar(schritt === 8 ? Math.max(1, 1.05 / camera.aspect) : abstandsFaktor())); }
+    } else if (welt === 'koerper' && schritt === 8) {
+      const krank = modell === 'mit', hf = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+      const breite = krank ? 19.5 : 10.5, hoehe = krank ? 10.5 : 21;
+      const d = Math.max(breite / 2 / (hf * camera.aspect), hoehe / 2 / hf) * 1.08;
+      zielBlick = krank ? v3(-0.2, 0.6, 0) : v3(-0.3, 1.6, 0); zielPos = zielBlick.clone().add(v3(0.4, 0.3, d));
+    } else if (welt === 'koerper') { const k = KAMERA_KOERPER[Math.min(schritt, 3)]; zielBlick = k.ziel.clone(); zielPos = k.ziel.clone().add(k.off.clone().multiplyScalar(abstandsFaktor())); }
     else { zielPos = darmKam.pos.clone(); zielBlick = darmKam.ziel.clone(); }
     const kk = zoom || springeKamera ? 1 : 1 - Math.exp(-2.6 * dt); springeKamera = false;
     kamPos.lerp(zielPos, kk); kamZiel.lerp(zielBlick, kk);
@@ -366,7 +399,16 @@ export function starteSzene(container, optionen = {}) {
   function animiereKoerper(zeit) {
     const t = schrittZeit;
     const istFolgen = schritt === 8, krank = istFolgen && modell === 'mit';
-    folgen.visible = istFolgen; burger.visible = !istFolgen;
+    folgen.visible = istFolgen; burger.visible = !istFolgen; folgenWelt.visible = istFolgen; matte.visible = krank;
+    let liegen = 0, huepf = 0;
+    if (krank) liegen = smooth(0.2, 1.4, t);
+    if (istFolgen && !krank) huepf = Math.abs(Math.sin(zeit * 3.4)) * smooth(0.2, 0.6, t);
+    koerperWelt.rotation.z = liegen * Math.PI / 2 + (krank ? Math.sin(zeit * 1.6) * 0.012 * liegen : 0);
+    koerperWelt.position.set(0, huepf * 1.4, 0);
+    if (krank) setzeArme(lerp(0.12, 0.05, liegen), lerp(0.05, -0.68, liegen), lerp(ZK - 0.02, 1.25, liegen));
+    else if (istFolgen) setzeArme(lerp(0.25, 2.7, huepf), 0, ZK - 0.02);
+    else setzeArme(0.12, 0.05, ZK - 0.02);
+    beine.forEach(b => { b.bein.rotation.z = b.sx * (istFolgen && !krank ? huepf * 0.38 : 0.02); });
     glut.visible = krank; blitze.forEach(b => b.visible = krank); zzz.visible = krank;
     batterieLeer.visible = krank; batterieVoll.visible = istFolgen && !krank;
     if (istFolgen) {
@@ -374,7 +416,8 @@ export function starteSzene(container, optionen = {}) {
       glut.material.opacity = 0.16 + 0.18 * puls; glut.scale.setScalar(1 + 0.05 * puls);
       blitze.forEach((b, i) => b.scale.setScalar(0.85 + 0.3 * (0.5 + 0.5 * Math.sin(zeit * 6 + i * 1.7))));
       const zu = (zeit * 0.35) % 1; zzz.position.set(1.85 + zu * 0.4, 7.7 + zu * 0.7, 0); zzz.material.opacity = Math.sin(zu * Math.PI);
-      batterieVoll.position.y = 7.6 + Math.sin(zeit * 2.5) * 0.06;
+      batterieVoll.position.set(-3.6, 8.9 + huepf * 1.4, 0);
+      batterieLeer.position.set(-1.2, 4.3, 0);
     }
     // Gesicht: müde und mit Bauchweh – oder fit
     augenListe.forEach(a => a.scale.y = krank ? 0.4 : 1.25);
@@ -415,7 +458,7 @@ export function starteSzene(container, optionen = {}) {
 
   function animiereDarm(dt, zeit) {
     const ziel = DARM[modell][schritt] || DARM[modell][4];
-    for (const k in z) { const tempo = k === 'h' ? 1.5 : 2.4; z[k] = lerp(z[k], ziel[k], 1 - Math.exp(-tempo * dt)); }
+    for (const k in z) { const tempo = k === 'h' ? 2.6 : 3.6; z[k] = lerp(z[k], ziel[k], 1 - Math.exp(-tempo * dt)); }
     zotten.forEach((v, i) => {
       dummy.position.set(v.x, 0, v.z);
       dummy.rotation.set(Math.sin(zeit * 1.2 + v.phase) * 0.04 * z.h, 0, Math.cos(zeit + v.phase) * 0.03 * z.h);
@@ -483,8 +526,8 @@ export function starteSzene(container, optionen = {}) {
     }
     let anker2 = null;
     if (welt === 'koerper' && schritt === 8) {
-      if (modell === 'mit') { anker = v3(-0.8, -0.6, 0.95); seite = -1; anker2 = v3(1.4, 7.0, 0); }
-      else { anker = batterieVoll.position.clone().add(v3(0.3, -0.25, 0)); seite = 1; }
+      if (modell === 'mit') { anker = koerperWelt.localToWorld(v3(-0.8, -0.6, 0.95)); seite = 1; anker2 = koerperWelt.localToWorld(v3(0.6, 7.3, 0)); }
+      else { anker = batterieVoll.position.clone().add(v3(0.5, -0.3, 0)); seite = 1; }
     }
     zeigeZweiten(anker2, s, B, H);
     proj.copy(anker).project(camera);

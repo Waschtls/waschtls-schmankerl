@@ -42,7 +42,7 @@
 .br-zoomtext { position: absolute; left: 50%; top: 34px; transform: translateX(-50%); z-index: 4; opacity: 0; transition: opacity .3s;
   background: rgba(18,38,28,.88); color: #fff; font-weight: 700; font-size: .9rem; padding: .5rem 1rem; border-radius: 999px; white-space: nowrap; }
 
-.br-steuerung { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 5; display: flex; align-items: center; gap: 6px;
+.br-steuerung { position: relative; margin: .75rem auto 0; width: fit-content; z-index: 5; display: flex; align-items: center; gap: 6px;
   padding: 6px; border-radius: 999px; background: rgba(18,38,28,.92); box-shadow: 0 12px 32px rgba(18,38,28,.25); }
 .br-steuerung button { border: 0; cursor: pointer; font: inherit; font-weight: 700; color: #fff; background: transparent;
   width: 40px; height: 40px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; gap: .45rem; }
@@ -96,3 +96,12 @@
 .br-nachlesen .eltern-zeile { display: block; font-size: .85rem; color: var(--br-leise); margin-top: .2rem; }
 
 .br-unsichtbar { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+/* Vollbild: Bild füllt den Bildschirm, Text und Steuerung darunter – nichts liegt über dem Modell */
+.br-huelle.vollbild { position: fixed; inset: 0; z-index: 1000; background: #F7F6F1; display: flex; flex-direction: column;
+  padding: max(10px, env(safe-area-inset-top)) 10px max(10px, env(safe-area-inset-bottom)); }
+.br-huelle.vollbild .br-buehne { flex: 1; height: auto; min-height: 0; max-height: none; border-radius: 20px; }
+.br-huelle.vollbild .br-steuerung { margin-top: .6rem; }
+.br-vb-text { margin: .7rem .3rem 0; font-size: .95rem; line-height: 1.5; color: #3B4540; max-height: 6.2em; overflow-y: auto; }
+.br-vb-text b { color: #12261C; }
+@media (min-width: 900px) { .br-vb-text { max-width: 760px; margin-left: auto; margin-right: auto; font-size: 1.05rem; } }

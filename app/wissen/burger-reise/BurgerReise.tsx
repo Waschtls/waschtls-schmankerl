@@ -10,12 +10,13 @@ import './burger-reise.css';
 // three.js + Szene erst laden, wenn die Reise im Bild ist – und nie auf dem Server
 const Szene3D = dynamic(() => import('./Szene3D'), { ssr: false });
 
-const DAUER = [3, 5.2, 5, 5, 4.8, 4.5, 4.5, 5, 6];       // Sekunden je Schritt
+const DAUER = [3, 5.2, 5, 5, 4.8, 4, 3.4, 3.6, 6];       // Sekunden je Schritt
 const bildPfad = (sz: Szenario, i: number) => `/images/burger-reise/${sz}-${i + 1}.webp`;
 
 const IconPlay = () => <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1 L9 5 L2 9 z" /></svg>;
 const IconPause = () => <svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1" width="2.6" height="8" rx="1" /><rect x="5.9" y="1" width="2.6" height="8" rx="1" /></svg>;
 const IconStopp = () => <svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1" y="1" width="8" height="8" rx="1.6" /></svg>;
+const IconVollbild = ({ an }: { an: boolean }) => <svg viewBox="0 0 10 10" aria-hidden="true"><path d={an ? 'M3.5 1 V3.5 H1 M6.5 1 V3.5 H9 M3.5 9 V6.5 H1 M6.5 9 V6.5 H9' : 'M1 3.5 V1 H3.5 M9 3.5 V1 H6.5 M1 6.5 V9 H3.5 M9 6.5 V9 H6.5'} fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>;
 const Pfeil = ({ r }: { r?: boolean }) => <svg viewBox="0 0 10 10" aria-hidden="true"><path d={r ? 'M3 1 L7 5 L3 9' : 'M7 1 L3 5 L7 9'} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>;
 
 // Ob das Gerät die 3D-Ansicht gut schafft – sonst statische Bilder
@@ -39,6 +40,8 @@ export default function BurgerReise() {
   const [imBild, setImBild] = useState(false);
   const [szeneBereit, setSzeneBereit] = useState(false);
   const [meldung, setMeldung] = useState('');
+  const [vollbild, setVollbild] = useState(false);
+  const huelle = useRef<HTMLDivElement>(null);
   const buehne = useRef<HTMLDivElement>(null);
   const balken = useRef<HTMLSpanElement[]>([]);
   const zoomAktiv = useRef(false);
@@ -102,6 +105,26 @@ export default function BurgerReise() {
     window.setTimeout(() => setMeldung(''), 5000);
   };
 
+  // Vollbild: echtes Vollbild, wo der Browser es kann – sonst füllt die Ansicht das Fenster (z. B. iPhone)
+  const umschaltenVollbild = async () => {
+    const el = huelle.current; if (!el) return;
+    if (!vollbild) {
+      setVollbild(true);
+      try { if (el.requestFullscreen && !document.fullscreenElement) await el.requestFullscreen(); } catch { /* Fenster-Variante reicht */ }
+    } else {
+      setVollbild(false);
+      try { if (document.fullscreenElement) await document.exitFullscreen(); } catch { /* ignorieren */ }
+    }
+  };
+  useEffect(() => {
+    if (!vollbild) return;
+    const vorher = document.body.style.overflow; document.body.style.overflow = 'hidden';
+    const taste = (e: KeyboardEvent) => { if (e.key === 'Escape') setVollbild(false); };
+    const raus = () => { if (!document.fullscreenElement) setVollbild(false); };
+    window.addEventListener('keydown', taste); document.addEventListener('fullscreenchange', raus);
+    return () => { document.body.style.overflow = vorher; window.removeEventListener('keydown', taste); document.removeEventListener('fullscreenchange', raus); };
+  }, [vollbild]);
+
   const zeige3D = darstellung === '3d' && imBild;
 
   return (
@@ -124,6 +147,7 @@ export default function BurgerReise() {
       </div>
 
       <div className="br-app">
+        <div className={`br-huelle${vollbild ? ' vollbild' : ''}`} ref={huelle}>
         <div className="br-buehne" ref={buehne}>
           {/* Standbild: Fallback und Platzhalter, bis das 3D-Modell bereit ist */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -140,6 +164,10 @@ export default function BurgerReise() {
               </button>
             ))}
           </div>
+        </div>
+        {vollbild && (
+          <div className="br-vb-text" aria-live="polite"><b>{s.t}</b> {s.k}</div>
+        )}
           <nav className="br-steuerung" aria-label="Steuerung der Reise">
             <button type="button" aria-label="Schritt zurück" disabled={schritt === 0} onClick={() => manuell(schritt - 1)}><Pfeil /></button>
             <button type="button" className="br-play" aria-label={spielt ? 'Pause' : 'Abspielen'} onClick={abspielen}>
@@ -148,6 +176,8 @@ export default function BurgerReise() {
             <button type="button" aria-label="Stopp" onClick={stopp}><IconStopp /></button>
             <span className="br-trenner" />
             <button type="button" aria-label="Schritt vor" disabled={schritt === ANZAHL_SCHRITTE - 1} onClick={() => manuell(schritt + 1)}><Pfeil r /></button>
+            <span className="br-trenner" />
+            <button type="button" aria-label={vollbild ? 'Vollbild beenden' : 'Vollbild'} onClick={umschaltenVollbild}><IconVollbild an={vollbild} /></button>
           </nav>
         </div>
 
