@@ -102,7 +102,7 @@ export const NEUIGKEITEN: Neuigkeit[] = [
     datum: 'September 2026',
     typ: 'Rezept',
     titel: 'Blechpizza glutenfrei',
-    desc: 'Teig gemeinsam gehen lassen, dann portionieren und ausrollen – 4 Bleche, kein Ooni nötig.',
+    desc: 'Teig gemeinsam gehen lassen, dann portionieren und ausrollen – 2 Bleche, kein Ooni nötig.',
     href: '/rezepte/blechpizza-glutenfrei',
   },
   {
