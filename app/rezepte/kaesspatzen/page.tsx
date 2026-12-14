@@ -34,7 +34,7 @@ export default function KaesspatzenPage() {
         'Frischer Schnittlauch zum Servieren',
       ]}
       zubereitung={[
-        'Mehl, Eier, Milch und Salz in einer Schüssel mit dem Handrührer zu einem glatten, zähen Teig verarbeiten. 20 Minuten ruhen lassen.',
+        'Mehl, Eier, Milch und Salz in einer Schüssel mit dem Handrührer zu einem glatten, zähen Teig verarbeiten. Der Teig kann sofort weiterverarbeitet werden, er muss nicht ruhen.',
         'Zwiebeln in dünne Ringe schneiden. In Butter bei mittlerer Hitze langsam goldbraun rösten (ca. 15 Min.) – nicht hetzen, die Geduld lohnt sich.',
         'Salzwasser in einem großen Topf zum Kochen bringen. Spätzleteig portionsweise durch den Hobel oder die Presse direkt ins Wasser drücken.',
         'Sobald die Spatzen oben schwimmen (ca. 2–3 Min.), mit einer Schaumkelle herausnehmen und kurz kalt abschrecken.',
@@ -45,7 +45,7 @@ export default function KaesspatzenPage() {
       naehrwerte={{ kalorien: 590, kohlenhydrate: 54, protein: 29, fett: 28, ballaststoffe: 2 }}
       tipps={[
         'Schär Mix It Universal gibt die beste Konsistenz – zu viel Reismehl allein macht die Spatzen zu fest.',
-        'Den Teig wirklich 20 Minuten ruhen lassen – das Mehl quillt auf und der Teig wird bindiger.',
+        'Der Teig muss nicht ruhen – einfach gut verrühren und gleich ins Wasser pressen.',
         'Für echte Alpenküche: Appenzeller statt Emmentaler – schärfer, nussiger.',
         'Reste am nächsten Tag in der Pfanne mit Butter anbraten – noch besser als frisch.',
       ]}

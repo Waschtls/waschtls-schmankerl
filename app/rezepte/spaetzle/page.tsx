@@ -33,7 +33,7 @@ export default function SpaetzlePage() {
         'Frische Petersilie oder Schnittlauch (optional)',
       ]}
       zubereitung={[
-        'Mehl, Eier, Milch, Salz und Muskat mit dem Handrührer zu einem glatten, zähen Teig schlagen, bis er Blasen wirft. 20 Minuten ruhen lassen.',
+        'Mehl, Eier, Milch, Salz und Muskat mit dem Handrührer zu einem glatten, zähen Teig schlagen, bis er Blasen wirft. Der Teig kann sofort verarbeitet werden, Ruhezeit ist nicht nötig.',
         'Salzwasser in einem großen Topf zum Kochen bringen, dann die Hitze etwas reduzieren, sodass es nur sanft sprudelt.',
         'Teig portionsweise durch den Spätzlehobel oder die Presse direkt ins Wasser drücken.',
         'Sobald die Spätzle oben schwimmen (ca. 2–3 Min.), mit einer Schaumkelle herausnehmen und kurz abtropfen lassen.',
@@ -41,7 +41,7 @@ export default function SpaetzlePage() {
       ]}
       naehrwerte={{ kalorien: 400, kohlenhydrate: 59, protein: 9, fett: 11, ballaststoffe: 2 }}
       tipps={[
-        'Den Teig wirklich 20 Minuten ruhen lassen – das Mehl quillt auf und der Teig wird bindiger.',
+        'Der Teig muss nicht ruhen – gut schlagen, bis er Blasen wirft, dann gleich ins Wasser pressen.',
         'Wird der Teig beim Pressen zu zäh, einen Schluck Milch einrühren; läuft er zu stark, 1–2 EL Mehl dazu.',
         'Für Kässpatzen die fertigen Spätzle mit Bergkäse schichten und überbacken – das Rezept dazu findest du unten.',
         'Reste am nächsten Tag in Butter goldbraun anbraten, ideal mit Spiegelei und Salat.',
