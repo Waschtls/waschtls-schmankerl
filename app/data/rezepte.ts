@@ -465,4 +465,13 @@ export const REZEPTE: Rezept[] = [
     vegetarisch: true, vegan: false, zuckerfrei: true, milchfrei: false, eierfrei: false,
     published: '2025-06', beliebtheit: 7,
   },
+  {
+    slug: 'spaetzle',
+    title: 'Spätzle',
+    desc: 'Das Grundrezept – weich, bissfest, perfekt zu Gulasch und Rahmsoße.',
+    time: '30 Min.', kat: 'grundrezepte', tags: ['mittagessen', 'abendessen'],
+    emoji: '🥣', naturalGf: false, beikost: false, kind: false,
+    vegetarisch: true, vegan: false, zuckerfrei: true, milchfrei: false, eierfrei: false,
+    published: '2026-12', beliebtheit: 7,
+  },
 ];

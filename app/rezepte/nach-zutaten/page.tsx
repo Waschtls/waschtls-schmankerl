@@ -148,6 +148,11 @@ const RECIPES: RecipeEntry[] = [
     keyIngredients: ['Schweineschnitzel', 'GF Paniermehl', 'Kartoffeln', 'Eier', 'Butter', 'Milch'],
   },
   {
+    title: 'Spätzle', slug: '/rezepte/spaetzle',
+    kat: 'Grundrezepte', minuten: 30, naturalGf: false, beikost: false,
+    keyIngredients: ['Schär Mix It', 'Eier', 'Milch', 'Butter'],
+  },
+  {
     title: 'Kässpatzen', slug: '/rezepte/kaesspatzen',
     kat: 'Abendessen', minuten: 40, naturalGf: false, beikost: false,
     keyIngredients: ['Schär Mix It', 'Eier', 'Käse'],

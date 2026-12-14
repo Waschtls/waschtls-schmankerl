@@ -24,7 +24,7 @@ export default function KaesspatzenPage() {
       zutaten={[
         '300 g Schär Mix It Universal (oder Mix C)',
         '4 Eier (Größe M)',
-        '150 ml Wasser (kalt)',
+        '150 ml Milch (kalt)',
         '1 TL Salz',
         '— Käse & Zwiebeln —',
         '300 g Bergkäse oder Emmentaler (frisch gerieben)',
@@ -34,7 +34,7 @@ export default function KaesspatzenPage() {
         'Frischer Schnittlauch zum Servieren',
       ]}
       zubereitung={[
-        'Mehl, Eier, Wasser und Salz in einer Schüssel mit dem Handrührer zu einem glatten, zähen Teig verarbeiten. 20 Minuten ruhen lassen.',
+        'Mehl, Eier, Milch und Salz in einer Schüssel mit dem Handrührer zu einem glatten, zähen Teig verarbeiten. 20 Minuten ruhen lassen.',
         'Zwiebeln in dünne Ringe schneiden. In Butter bei mittlerer Hitze langsam goldbraun rösten (ca. 15 Min.) – nicht hetzen, die Geduld lohnt sich.',
         'Salzwasser in einem großen Topf zum Kochen bringen. Spätzleteig portionsweise durch den Hobel oder die Presse direkt ins Wasser drücken.',
         'Sobald die Spatzen oben schwimmen (ca. 2–3 Min.), mit einer Schaumkelle herausnehmen und kurz kalt abschrecken.',
