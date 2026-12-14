@@ -53,7 +53,6 @@ export default function Blechpizza() {
       ]}
       naehrwerte={{ kalorien: 390, kohlenhydrate: 64, protein: 12, fett: 10, ballaststoffe: 3 }}
       tipps={[
-        'Packpapier statt Backpapier auf der Arbeitsfläche: klebt weniger an als Frischhaltefolie und lässt sich leichter anheben.',
         'GF-Teig ist klebriger als normaler Hefeteig – ruhig großzügig mit Mehl bestäuben. Zu wenig Mehl = Teig reißt beim Anheben.',
         'Einstellbarer Teigroller: die abnehmbaren Ringe geben gleichmäßige Dicke vor – damit wird der Boden überall gleich dünn und bäckt gleichmäßig durch.',
         'Nicht zu viel Belag: Blechpizza neigt schneller zu matschigen Stellen als die runde Variante. Tomatensauce und Käse dünn auftragen.',
