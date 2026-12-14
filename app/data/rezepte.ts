@@ -403,7 +403,7 @@ export const REZEPTE: Rezept[] = [
   {
     slug: 'blechpizza-glutenfrei',
     title: 'Blechpizza glutenfrei',
-    desc: 'Teig gemeinsam gehen lassen, dann ausrollen – 4 Bleche, normaler Backofen, 210 °C.',
+    desc: 'Teig gemeinsam gehen lassen, dann ausrollen – 2 Bleche, normaler Backofen, 210 °C.',
     time: '30 Min.', kat: 'abendessen', tags: ['hefeteig', 'kindergeburtstag'],
     emoji: '🍕', naturalGf: false, beikost: false, kind: true,
     vegetarisch: false, vegan: false, zuckerfrei: true, milchfrei: false, eierfrei: false,
@@ -464,5 +464,14 @@ export const REZEPTE: Rezept[] = [
     emoji: '🥟', naturalGf: false, beikost: false, kind: false,
     vegetarisch: true, vegan: false, zuckerfrei: true, milchfrei: false, eierfrei: false,
     published: '2025-06', beliebtheit: 7,
+  },
+  {
+    slug: 'spaetzle',
+    title: 'Spätzle',
+    desc: 'Das Grundrezept – weich, bissfest, perfekt zu Gulasch und Rahmsoße.',
+    time: '30 Min.', kat: 'grundrezepte', tags: ['mittagessen', 'abendessen'],
+    emoji: '🥣', naturalGf: false, beikost: false, kind: false,
+    vegetarisch: true, vegan: false, zuckerfrei: true, milchfrei: false, eierfrei: false,
+    published: '2026-12', beliebtheit: 7,
   },
 ];

@@ -16,6 +16,13 @@ export type Neuigkeit = {
 export const NEUIGKEITEN: Neuigkeit[] = [
   {
     datum: 'Dezember 2026',
+    typ: 'Rezept',
+    titel: 'Spätzle (glutenfrei)',
+    desc: 'Das Grundrezept mit Milch im Teig – Beilage zu Gulasch und Basis für Kässpatzen.',
+    href: '/rezepte/spaetzle',
+  },
+  {
+    datum: 'Dezember 2026',
     typ: 'Wissen',
     titel: 'Zöliakie-Medikamente: Stand Dezember 2026',
     desc: 'Zwei positive Phase-2-Studien, das Aus für die Enzym-Pille – ehrlich eingeordnet.',
@@ -95,7 +102,7 @@ export const NEUIGKEITEN: Neuigkeit[] = [
     datum: 'September 2026',
     typ: 'Rezept',
     titel: 'Blechpizza glutenfrei',
-    desc: 'Teig gemeinsam gehen lassen, dann portionieren und ausrollen – 4 Bleche, kein Ooni nötig.',
+    desc: 'Teig gemeinsam gehen lassen, dann portionieren und ausrollen – 2 Bleche, kein Ooni nötig.',
     href: '/rezepte/blechpizza-glutenfrei',
   },
   {

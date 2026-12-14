@@ -67,7 +67,7 @@ const SEARCH_INDEX: SearchItem[] = [
   { title: 'Vorlagen: Musterbrief & Checkliste', desc: 'Text kopieren oder als Word-Datei herunterladen – mit Platzhaltern', href: '/wissen/schule-kita/vorlagen', type: 'Wissen', tags: 'musterbrief brief vorlage checkliste kita schule erzieher lehrer knete pflegeartikel word download' },
   { title: 'Kokos-Schoko-Mousse',         desc: 'Dessert · 5 Min · vegan · ohne raffinierten Zucker',           href: '/rezepte/kokos-schoko-mousse',          type: 'Rezept', tags: 'kokos schokolade mousse dessert vegan datteln kokosmilch kakao schnell' },
   { title: 'Bananenwaffeln mit Datteln',  desc: 'Frühstück · 30 Min · ohne Spezialmehl · zuckerfrei',           href: '/rezepte/bananenwaffeln-datteln',       type: 'Rezept', tags: 'banane waffeln datteln haferflocken frühstück dessert zuckerfrei ohne mehl' },
-  { title: 'Blechpizza glutenfrei',       desc: 'Abendessen · 30 Min · 4 Bleche · Familienrezept',               href: '/rezepte/blechpizza-glutenfrei',         type: 'Rezept', tags: 'blechpizza pizza blech hefeteig backofen ausrollen teigroller familie abendessen freitag' },
+  { title: 'Blechpizza glutenfrei',       desc: 'Abendessen · 30 Min · 2 Bleche · Familienrezept',               href: '/rezepte/blechpizza-glutenfrei',         type: 'Rezept', tags: 'blechpizza pizza blech hefeteig backofen ausrollen teigroller familie abendessen freitag' },
 ];
 
 function searchText(query: string): SearchItem[] {
