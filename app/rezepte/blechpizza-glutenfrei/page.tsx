@@ -47,7 +47,7 @@ export default function Blechpizza() {
         'Backblech mit Backpapier auslegen. Packpapier auf die Arbeitsfläche legen, mit GF-Mehl (Reismehl oder Maismehl) bestäuben.',
         'Jede Portion auf dem bemehlten Packpapier mit dem Edelstahl-Teigroller ausrollen – von der Mitte nach außen, gleichmäßig dünn. Dicke ca. 3–4 mm. Die einstellbaren Ringe am Teigroller helfen dabei, überall gleich dick zu bleiben.',
         'Ausgerollten Boden vorsichtig auf das Backblech heben (Packpapier kann direkt mitgebacken werden).',
-        'Ofen auf 210 °C Ober-/Unterhitze vorheizen.',
+        'Ofen auf 210 °C Umluft vorheizen.',
         'Pizzaboden dünn mit passierten Tomaten bestreichen, salzen und mit Oregano würzen. Mozzarella und Belag nach Wahl drauf.',
         'Im vorgeheizten Ofen 15–20 Minuten backen bis der Rand goldbraun und der Käse blasig ist.',
       ]}
