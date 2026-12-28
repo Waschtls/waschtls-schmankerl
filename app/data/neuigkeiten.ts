@@ -17,6 +17,27 @@ export const NEUIGKEITEN: Neuigkeit[] = [
   {
     datum: 'Dezember 2026',
     typ: 'Rezept',
+    titel: 'Süßkartoffel-Kichererbsen-Blech',
+    desc: 'Ofengemüse mit knusprigen Kichererbsen und Joghurtdip – alles auf einem Blech.',
+    href: '/rezepte/suesskartoffel-kichererbsen-blech',
+  },
+  {
+    datum: 'Dezember 2026',
+    typ: 'Rezept',
+    titel: 'Linsenbolognese',
+    desc: 'Sämige Sauce aus roten Linsen zu glutenfreien Spaghetti – günstig und sättigend.',
+    href: '/rezepte/linsenbolognese',
+  },
+  {
+    datum: 'Dezember 2026',
+    typ: 'Rezept',
+    titel: 'Gemüse-Frittata',
+    desc: 'Dickes Pfannen-Omelett mit Gemüse, warm wie kalt ideal für Reste und Brotdose.',
+    href: '/rezepte/gemuese-frittata',
+  },
+  {
+    datum: 'Dezember 2026',
+    typ: 'Rezept',
     titel: 'Sommerrollen mit Erdnuss-Dip',
     desc: 'Frisch gerollt mit Reispapier, Gemüse und Kräutern – von Natur aus glutenfrei, mit glutenfreiem Dip.',
     href: '/rezepte/sommerrollen',

@@ -146,7 +146,22 @@ const RECIPES: RecipeEntry[] = [
     kat: 'Mittagessen', minuten: 30, naturalGf: false, beikost: false,
     keyIngredients: ['Reispapier', 'Reisnudeln', 'Karotten', 'Gurke', 'Paprika', 'Avocado', 'Erdnussmus'],
   },
+  {
+    title: 'Gemüse-Frittata', slug: '/rezepte/gemuese-frittata',
+    kat: 'Mittagessen', minuten: 30, naturalGf: true, beikost: false,
+    keyIngredients: ['Eier', 'Zucchini', 'Paprika', 'Spinat', 'Parmesan'],
+  },
   // ── Abendessen ──
+  {
+    title: 'Linsenbolognese', slug: '/rezepte/linsenbolognese',
+    kat: 'Abendessen', minuten: 35, naturalGf: false, beikost: false,
+    keyIngredients: ['Rote Linsen', 'GF Spaghetti', 'Karotten', 'Tomaten gehackt (Dose)', 'Tomatenmark'],
+  },
+  {
+    title: 'Süßkartoffel-Kichererbsen-Blech', slug: '/rezepte/suesskartoffel-kichererbsen-blech',
+    kat: 'Abendessen', minuten: 45, naturalGf: true, beikost: false,
+    keyIngredients: ['Süßkartoffeln', 'Kichererbsen (Dose)', 'Paprika', 'Joghurt'],
+  },
   {
     title: 'Schnitzel mit Kartoffelbrei', slug: '/rezepte/schnitzel-kartoffelbrei',
     kat: 'Abendessen', minuten: 35, naturalGf: false, beikost: true,
