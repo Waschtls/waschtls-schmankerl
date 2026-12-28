@@ -474,4 +474,13 @@ export const REZEPTE: Rezept[] = [
     vegetarisch: true, vegan: false, zuckerfrei: true, milchfrei: false, eierfrei: false,
     published: '2026-12', beliebtheit: 7,
   },
+  {
+    slug: 'sommerrollen',
+    title: 'Sommerrollen mit Erdnuss-Dip',
+    desc: 'Reispapier, Reisnudeln, Gemüse und Kräuter – frisch, ohne Kochen, mit Erdnuss-Dip.',
+    time: '30 Min.', kat: 'mittagessen', tags: ['abendessen', 'snacks'],
+    emoji: '🥢', naturalGf: false, beikost: false, kind: true,
+    vegetarisch: true, vegan: false, zuckerfrei: false, milchfrei: true, eierfrei: true,
+    published: '2026-12', beliebtheit: 6,
+  },
 ];

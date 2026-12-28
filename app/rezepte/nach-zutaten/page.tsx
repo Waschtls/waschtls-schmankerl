@@ -141,6 +141,11 @@ const RECIPES: RecipeEntry[] = [
     kat: 'Mittagessen', minuten: 30, naturalGf: true, beikost: false,
     keyIngredients: ['Kartoffeln', 'Eier', 'Zwiebel'],
   },
+  {
+    title: 'Sommerrollen mit Erdnuss-Dip', slug: '/rezepte/sommerrollen',
+    kat: 'Mittagessen', minuten: 30, naturalGf: false, beikost: false,
+    keyIngredients: ['Reispapier', 'Reisnudeln', 'Karotten', 'Gurke', 'Paprika', 'Avocado', 'Erdnussmus'],
+  },
   // ── Abendessen ──
   {
     title: 'Schnitzel mit Kartoffelbrei', slug: '/rezepte/schnitzel-kartoffelbrei',

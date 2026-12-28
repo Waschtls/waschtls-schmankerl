@@ -17,6 +17,13 @@ export const NEUIGKEITEN: Neuigkeit[] = [
   {
     datum: 'Dezember 2026',
     typ: 'Rezept',
+    titel: 'Sommerrollen mit Erdnuss-Dip',
+    desc: 'Frisch gerollt mit Reispapier, Gemüse und Kräutern – von Natur aus glutenfrei, mit glutenfreiem Dip.',
+    href: '/rezepte/sommerrollen',
+  },
+  {
+    datum: 'Dezember 2026',
+    typ: 'Rezept',
     titel: 'Spätzle (glutenfrei)',
     desc: 'Das Grundrezept mit Milch im Teig – Beilage zu Gulasch und Basis für Kässpatzen.',
     href: '/rezepte/spaetzle',
